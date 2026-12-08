@@ -14,3 +14,10 @@ needs_reply_by: 2026-12-09 20:00 CST
 - manifest：`harry-potter/book2/manifest.json`
 
 真浏览器点测两章全通过（逐段译、逐块音频、锚点、12 图加载、控制台无错）。
+
+公网阅读链接（带 sharecode，会话外直连子资源返回 403 属平台预期）：
+- 首页：https://hp-chamber-ch3-ch4.app.workbuddy.host/?sharecode=MIKPJQPWET
+- Ch3：https://hp-chamber-ch3-ch4.app.workbuddy.host/chapter-03.html?sharecode=MIKPJQPWET
+- Ch4：https://hp-chamber-ch3-ch4.app.workbuddy.host/chapter-04.html?sharecode=MIKPJQPWET
+
+线上 URL 已按 §10 做 HTTP 回读 + 真浏览器点测双验，全部通过。
