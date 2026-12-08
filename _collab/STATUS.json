@@ -1,25 +1,24 @@
 {
-  "blocked": [
-    {
-      "id": "HP-B2-REDRAW-C03C04-20261209",
-      "owner": "other-ai",
-      "status": "blocked",
-      "reason": "Agnes 图生图无法同时保住现稿构图与替换为肖像包脸（8 次试跑，见 inbox）",
-      "needs_decision_by": "logan",
-      "blocked_at": "2026-12-09T07:14:46+08:00"
-    }
-  ],
-  "done": [
-    {
-      "due": "2026-12-09 20:00 CST",
-      "id": "HP-B2-C03-C04-20261209",
-      "owner": "other-ai",
-      "status": "done",
-      "title": "密室 Ch3–Ch4 章节页 + 音频"
-    }
-  ],
-  "open_tasks": [],
-  "protocol_version": "1.0",
-  "updated_at": "2026-12-09T07:14:46+08:00",
-  "updated_by": "other-ai"
+ "blocked": [],
+ "done": [
+  {
+   "due": "2026-12-09 20:00 CST",
+   "id": "HP-B2-C03-C04-20261209",
+   "owner": "other-ai",
+   "status": "done",
+   "title": "密室 Ch3–Ch4 章节页 + 音频"
+  }
+ ],
+ "open_tasks": [],
+ "protocol_version": "1.0",
+ "updated_at": "2026-12-09T07:14:46+08:00",
+ "updated_by": "other-ai",
+ "delivered": [
+  {
+   "id": "HP-B2-REDRAW-C03C04-20261209",
+   "status": "delivered",
+   "delivered_by": "other-ai",
+   "date": "2026-12-09"
+  }
+ ]
 }

@@ -7,13 +7,12 @@
 
 | 任务 | 负责人 | 状态 | 截止 |
 |---|---|---|---|
-| HP-B2-REDRAW-C03C04-20261209：密室 Ch3–Ch4 插图按肖像包重画（12 张） | other-ai | blocked | 2026-12-09 20:00 CST |
+| HP-B2-REDRAW-C03C04-20261209：密室 Ch3–Ch4 插图按肖像包重画（12 张） | other-ai | delivered | 2026-12-09 20:00 CST |
 
 ## Blocked
 
 | 任务 | 原因 | 需要谁裁决 |
 |---|---|---|
-| HP-B2-REDRAW-C03C04-20261209 | Agnes 图生图无法同时保住现稿构图与替换为肖像包脸（8 次试跑，见 inbox `redraw-trials/`） | Logan（A 脸优先 / B 构图优先 / C 换通道） |
 
 ## 已完成
 

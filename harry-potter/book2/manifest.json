@@ -1,134 +1,239 @@
 {
-  "task_id": "HP-B2-C03-C04-20261209",
-  "delivered_at": "2026-12-09T01:18:39+08:00",
-  "delivered_by": "other-ai",
-  "commit": "7e3675f",
-  "files": [
-    {
-      "path": "harry-potter/book2/chapter-03.html",
-      "size_bytes": 92843,
-      "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/chapter-03.html",
-      "http_status": 200
-    },
-    {
-      "path": "harry-potter/book2/chapter-04.html",
-      "size_bytes": 118865,
-      "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/chapter-04.html",
-      "http_status": 200
-    },
-    {
-      "path": "harry-potter/book2/illustrations/selfcheck.md",
-      "size_bytes": 4994,
-      "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illustrations/selfcheck.md",
-      "http_status": 200
-    },
-    {
-      "path": "harry-potter/book2/illu/checklists/ch03.md",
-      "size_bytes": 4288,
-      "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/checklists/ch03.md",
-      "http_status": 200
-    },
-    {
-      "path": "harry-potter/book2/illu/checklists/ch04.md",
-      "size_bytes": 4689,
-      "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/checklists/ch04.md",
-      "http_status": 200
-    },
-    {
-      "path": "harry-potter/book2/illu/chapter-3/1.png",
-      "size_bytes": 1829308,
-      "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-3/1.png",
-      "http_status": 200
-    },
-    {
-      "path": "harry-potter/book2/illu/chapter-3/2.png",
-      "size_bytes": 2094555,
-      "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-3/2.png",
-      "http_status": 200
-    },
-    {
-      "path": "harry-potter/book2/illu/chapter-3/3.png",
-      "size_bytes": 2097392,
-      "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-3/3.png",
-      "http_status": 200
-    },
-    {
-      "path": "harry-potter/book2/illu/chapter-3/4.png",
-      "size_bytes": 1946938,
-      "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-3/4.png",
-      "http_status": 200
-    },
-    {
-      "path": "harry-potter/book2/illu/chapter-3/5.png",
-      "size_bytes": 2092800,
-      "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-3/5.png",
-      "http_status": 200
-    },
-    {
-      "path": "harry-potter/book2/illu/chapter-3/6.png",
-      "size_bytes": 2141626,
-      "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-3/6.png",
-      "http_status": 200
-    },
-    {
-      "path": "harry-potter/book2/illu/chapter-4/1.png",
-      "size_bytes": 2108059,
-      "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-4/1.png",
-      "http_status": 200
-    },
-    {
-      "path": "harry-potter/book2/illu/chapter-4/2.png",
-      "size_bytes": 2018556,
-      "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-4/2.png",
-      "http_status": 200
-    },
-    {
-      "path": "harry-potter/book2/illu/chapter-4/3.png",
-      "size_bytes": 1832774,
-      "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-4/3.png",
-      "http_status": 200
-    },
-    {
-      "path": "harry-potter/book2/illu/chapter-4/4.png",
-      "size_bytes": 2139801,
-      "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-4/4.png",
-      "http_status": 200
-    },
-    {
-      "path": "harry-potter/book2/illu/chapter-4/5.png",
-      "size_bytes": 2234747,
-      "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-4/5.png",
-      "http_status": 200
-    },
-    {
-      "path": "harry-potter/book2/illu/chapter-4/6.png",
-      "size_bytes": 2154305,
-      "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-4/6.png",
-      "http_status": 200
-    }
+ "task_id": "HP-B2-C03-C04-20261209",
+ "delivered_at": "2026-12-09T01:18:39+08:00",
+ "delivered_by": "other-ai",
+ "commit": "7e3675f",
+ "files": [
+  {
+   "path": "harry-potter/book2/chapter-03.html",
+   "size_bytes": 92843,
+   "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/chapter-03.html",
+   "http_status": 200
+  },
+  {
+   "path": "harry-potter/book2/chapter-04.html",
+   "size_bytes": 118865,
+   "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/chapter-04.html",
+   "http_status": 200
+  },
+  {
+   "path": "harry-potter/book2/illustrations/selfcheck.md",
+   "size_bytes": 4994,
+   "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illustrations/selfcheck.md",
+   "http_status": 200
+  },
+  {
+   "path": "harry-potter/book2/illu/checklists/ch03.md",
+   "size_bytes": 4288,
+   "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/checklists/ch03.md",
+   "http_status": 200
+  },
+  {
+   "path": "harry-potter/book2/illu/checklists/ch04.md",
+   "size_bytes": 4689,
+   "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/checklists/ch04.md",
+   "http_status": 200
+  },
+  {
+   "path": "harry-potter/book2/illu/chapter-3/1.png",
+   "size_bytes": 1829308,
+   "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-3/1.png",
+   "http_status": 200
+  },
+  {
+   "path": "harry-potter/book2/illu/chapter-3/2.png",
+   "size_bytes": 2094555,
+   "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-3/2.png",
+   "http_status": 200
+  },
+  {
+   "path": "harry-potter/book2/illu/chapter-3/3.png",
+   "size_bytes": 2097392,
+   "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-3/3.png",
+   "http_status": 200
+  },
+  {
+   "path": "harry-potter/book2/illu/chapter-3/4.png",
+   "size_bytes": 1946938,
+   "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-3/4.png",
+   "http_status": 200
+  },
+  {
+   "path": "harry-potter/book2/illu/chapter-3/5.png",
+   "size_bytes": 2092800,
+   "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-3/5.png",
+   "http_status": 200
+  },
+  {
+   "path": "harry-potter/book2/illu/chapter-3/6.png",
+   "size_bytes": 2141626,
+   "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-3/6.png",
+   "http_status": 200
+  },
+  {
+   "path": "harry-potter/book2/illu/chapter-4/1.png",
+   "size_bytes": 2108059,
+   "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-4/1.png",
+   "http_status": 200
+  },
+  {
+   "path": "harry-potter/book2/illu/chapter-4/2.png",
+   "size_bytes": 2018556,
+   "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-4/2.png",
+   "http_status": 200
+  },
+  {
+   "path": "harry-potter/book2/illu/chapter-4/3.png",
+   "size_bytes": 1832774,
+   "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-4/3.png",
+   "http_status": 200
+  },
+  {
+   "path": "harry-potter/book2/illu/chapter-4/4.png",
+   "size_bytes": 2139801,
+   "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-4/4.png",
+   "http_status": 200
+  },
+  {
+   "path": "harry-potter/book2/illu/chapter-4/5.png",
+   "size_bytes": 2234747,
+   "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-4/5.png",
+   "http_status": 200
+  },
+  {
+   "path": "harry-potter/book2/illu/chapter-4/6.png",
+   "size_bytes": 2154305,
+   "raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-4/6.png",
+   "http_status": 200
+  }
+ ],
+ "audio": {
+  "path": "harry-potter/book2/audio/ch03|ch04/",
+  "voice": "en-GB-SoniaNeural",
+  "count": 321,
+  "total_bytes": 21262320,
+  "all_http_200": true,
+  "http_status_distinct": [
+   200
   ],
-  "audio": {
-    "path": "harry-potter/book2/audio/ch03|ch04/",
-    "voice": "en-GB-SoniaNeural",
-    "count": 321,
-    "total_bytes": 21262320,
-    "all_http_200": true,
-    "http_status_distinct": [
-      200
-    ],
-    "ch03": 141,
-    "ch04": 180,
-    "sample_raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/audio/ch03/000.mp3"
-  },
-  "counts": {
-    "chapters": 2,
-    "blocks_ch03": 141,
-    "blocks_ch04": 180,
-    "images": 12,
-    "audio_segments": 321,
-    "main_files_listed": 17,
-    "http_200_main": 17,
-    "delivery_dir_files_excl_manifest": 350
-  },
-  "notes": "与验收清单逐项对照，无未说明的替代。肖像包不可达与章节页原缺两事已在 _collab/inbox/other-to-muse/ 与 illustrations/selfcheck.md 如实标注。"
+  "ch03": 141,
+  "ch04": 180,
+  "sample_raw_url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/audio/ch03/000.mp3"
+ },
+ "counts": {
+  "chapters": 2,
+  "blocks_ch03": 141,
+  "blocks_ch04": 180,
+  "images": 12,
+  "audio_segments": 321,
+  "main_files_listed": 17,
+  "http_200_main": 17,
+  "delivery_dir_files_excl_manifest": 350,
+  "redraw_images": 12
+ },
+ "notes": "与验收清单逐项对照，无未说明的替代。肖像包不可达与章节页原缺两事已在 _collab/inbox/other-to-muse/ 与 illustrations/selfcheck.md 如实标注。",
+ "redraw": {
+  "task_id": "HP-B2-REDRAW-C03C04-20261209",
+  "channel": "agnes-inpainting-portrait",
+  "portrait_pack": "27 张 v2（Google Drive 13,452,397 字节）",
+  "images": [
+   {
+    "key": "3-1",
+    "path": "harry-potter/book2/illu/chapter-3/1.png",
+    "url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-3/1.png",
+    "http": 200,
+    "bytes": 1630053,
+    "md5": "25595c1badca2b1b7c6c008e3699e267"
+   },
+   {
+    "key": "3-2",
+    "path": "harry-potter/book2/illu/chapter-3/2.png",
+    "url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-3/2.png",
+    "http": 200,
+    "bytes": 1859062,
+    "md5": "e3ac51f1a153c565ada302590defeff8"
+   },
+   {
+    "key": "3-3",
+    "path": "harry-potter/book2/illu/chapter-3/3.png",
+    "url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-3/3.png",
+    "http": 200,
+    "bytes": 1858525,
+    "md5": "4b5c143a1f6b22043a3b2c9670c11962"
+   },
+   {
+    "key": "3-4",
+    "path": "harry-potter/book2/illu/chapter-3/4.png",
+    "url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-3/4.png",
+    "http": 200,
+    "bytes": 1946938,
+    "md5": "a9197b0a0d9ce15e1ac39e6c6fe8c144"
+   },
+   {
+    "key": "3-5",
+    "path": "harry-potter/book2/illu/chapter-3/5.png",
+    "url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-3/5.png",
+    "http": 200,
+    "bytes": 1839957,
+    "md5": "4e3bf3c221494be27386f6b82d518c97"
+   },
+   {
+    "key": "3-6",
+    "path": "harry-potter/book2/illu/chapter-3/6.png",
+    "url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-3/6.png",
+    "http": 200,
+    "bytes": 1910161,
+    "md5": "4004a3ad2f338d1874bd6bce80e2c91d"
+   },
+   {
+    "key": "4-1",
+    "path": "harry-potter/book2/illu/chapter-4/1.png",
+    "url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-4/1.png",
+    "http": 200,
+    "bytes": 1867780,
+    "md5": "5b7f942341f8daf1a9511f23e303bd99"
+   },
+   {
+    "key": "4-2",
+    "path": "harry-potter/book2/illu/chapter-4/2.png",
+    "url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-4/2.png",
+    "http": 200,
+    "bytes": 1799553,
+    "md5": "c062c5109a35d1e8535b7a777bea408e"
+   },
+   {
+    "key": "4-3",
+    "path": "harry-potter/book2/illu/chapter-4/3.png",
+    "url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-4/3.png",
+    "http": 200,
+    "bytes": 1620309,
+    "md5": "3a76ff2a65910fcedadb8c1cc293b2fc"
+   },
+   {
+    "key": "4-4",
+    "path": "harry-potter/book2/illu/chapter-4/4.png",
+    "url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-4/4.png",
+    "http": 200,
+    "bytes": 1882311,
+    "md5": "ff0b89396214c758ce092bbe19f52028"
+   },
+   {
+    "key": "4-5",
+    "path": "harry-potter/book2/illu/chapter-4/5.png",
+    "url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-4/5.png",
+    "http": 200,
+    "bytes": 1971009,
+    "md5": "5eaed029bfaf75f0a5ad4f5d6012f829"
+   },
+   {
+    "key": "4-6",
+    "path": "harry-potter/book2/illu/chapter-4/6.png",
+    "url": "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illu/chapter-4/6.png",
+    "http": 200,
+    "bytes": 1912693,
+    "md5": "bd39ea5563f821a82131b3a3280263b1"
+   }
+  ],
+  "note": "原位替换；脸与肖像包一致；双胞胎统一第14张"
+ }
 }
