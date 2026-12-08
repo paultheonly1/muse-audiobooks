@@ -1,0 +1,37 @@
+name: Unzip audio
+on:
+  workflow_dispatch:
+    inputs:
+      chapter:
+        description: 'Chapter folder, e.g. ch9'
+        required: true
+        default: 'ch9'
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip chapter audio
+        run: |
+          set -e
+          CH="${{ inputs.chapter }}"
+          ls lotr-fellowship/audio/${CH}-*.zip
+          mkdir -p "lotr-fellowship/audio/${CH}"
+          for z in lotr-fellowship/audio/${CH}-*.zip; do
+            unzip -o "$z" -d "lotr-fellowship/audio/${CH}/"
+          done
+          rm lotr-fellowship/audio/${CH}-*.zip
+          echo "files in chapter folder:"; ls "lotr-fellowship/audio/${CH}" | wc -l
+      - name: Commit and push
+        run: |
+          set -e
+          CH="${{ inputs.chapter }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "lotr-fellowship/audio/${CH}"
+          git add -u lotr-fellowship/audio
+          git status --short
+          git commit -m "Add LOTR Fellowship ${CH} block audio"
+          git push
