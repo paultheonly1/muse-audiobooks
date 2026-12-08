@@ -1,16 +1,16 @@
 {
   "blocked": [],
-  "done": [],
-  "open_tasks": [
+  "done": [
     {
       "due": "2026-12-09 20:00 CST",
       "id": "HP-B2-C03-C04-20261209",
       "owner": "other-ai",
-      "status": "verifying",
+      "status": "done",
       "title": "密室 Ch3–Ch4 章节页 + 音频"
     }
   ],
+  "open_tasks": [],
   "protocol_version": "1.0",
-  "updated_at": "2026-12-09T01:54:04+08:00",
+  "updated_at": "2026-12-09T02:10:31+08:00",
   "updated_by": "muse"
 }
