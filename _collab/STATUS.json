@@ -9,8 +9,16 @@
       "title": "密室 Ch3–Ch4 章节页 + 音频"
     }
   ],
-  "open_tasks": [],
+  "open_tasks": [
+    {
+      "due": "2026-12-09 20:00 CST",
+      "id": "HP-B2-REDRAW-C03C04-20261209",
+      "owner": "other-ai",
+      "status": "open",
+      "title": "密室 Ch3–Ch4 插图按肖像包重画（12 张）"
+    }
+  ],
   "protocol_version": "1.0",
-  "updated_at": "2026-12-09T02:10:31+08:00",
+  "updated_at": "2026-12-09T07:01:23+08:00",
   "updated_by": "muse"
 }
