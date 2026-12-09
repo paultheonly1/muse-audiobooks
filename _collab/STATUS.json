@@ -1,24 +1,25 @@
 {
- "blocked": [],
- "done": [
-  {
-   "due": "2026-12-09 20:00 CST",
-   "id": "HP-B2-C03-C04-20261209",
-   "owner": "other-ai",
-   "status": "done",
-   "title": "密室 Ch3–Ch4 章节页 + 音频"
-  }
- ],
- "open_tasks": [],
- "protocol_version": "1.0",
- "updated_at": "2026-12-09T07:14:46+08:00",
- "updated_by": "other-ai",
- "delivered": [
-  {
-   "id": "HP-B2-REDRAW-C03C04-20261209",
-   "status": "delivered",
-   "delivered_by": "other-ai",
-   "date": "2026-12-09"
-  }
- ]
+  "blocked": [],
+  "done": [
+    {
+      "due": "2026-12-09 20:00 CST",
+      "id": "HP-B2-C03-C04-20261209",
+      "owner": "other-ai",
+      "status": "done",
+      "title": "密室 Ch3–Ch4 章节页 + 音频"
+    }
+  ],
+  "open_tasks": [
+    {
+      "due": "2026-12-09 20:00 CST",
+      "id": "HP-B2-REDRAW-C03C04-20261209",
+      "owner": "other-ai",
+      "status": "verifying",
+      "title": "密室 Ch3–Ch4 插图按肖像包重画（12 张）"
+    }
+  ],
+  "protocol_version": "1.0",
+  "updated_at": "2026-12-09T08:02:37+08:00",
+  "updated_by": "muse",
+  "delivered": []
 }
