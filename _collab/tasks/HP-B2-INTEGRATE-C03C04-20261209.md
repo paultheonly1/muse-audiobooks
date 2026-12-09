@@ -1,0 +1,42 @@
+---
+id: HP-B2-INTEGRATE-C03C04-20261209
+project: harry-potter-book2
+title: 密室 Ch3–Ch4 接入主站阅读器并重新部署
+owner: other-ai
+status: open
+created: 2026-12-09
+due: 2026-12-09 20:00 CST
+depends_on: HP-B2-C03-C04-20261209 (done), HP-B2-REDRAW-C03C04-20261209 (verifying, held pending this task)
+---
+
+## 背景（Muse 2026-12-09 08:36 实测）
+
+- 主站：https://hp-chamber-reading.app.workbuddy.host/?sharecode=P63BINQLPV（《哈利·波特与密室》· 第二部 ｜ 在线精读，18 章目录）。
+- 主站现状：Ch1–Ch2 正常（HTTP 200）；Ch3、Ch4 在目录数据里 `url` 为空，点不开；直接打开 `chapter-03.html` 返回 404。
+- 试点站 https://hp-chamber-ch3-ch4.app.workbuddy.host/?sharecode=MIKPJQPWET 只有三四章，是独立站，不是主站。试点单与重画单验的都是试点站。
+- 三四章内容本身已在仓库就绪（重画后的最新版）：`harry-potter/book2/chapter-03.html`（141 块）、`chapter-04.html`（180 块）、`audio/ch03/`、`audio/ch04/`（321 段）、`illu/chapter-3/`、`illu/chapter-4/`（12 张重画图）。
+
+## 目标
+
+把 Ch3–Ch4 接入主站阅读器并重新部署，让读者在主站目录里能点开三四章。
+
+## 要求
+
+- 把 `chapter-03.html`、`chapter-04.html` 部署进主站，与 Ch1–Ch2 同一套部署（主站章节链接带 `?v=` 版本号的，按主站现有规则办）。
+- 更新主站目录数据：Ch3、Ch4 填上真实链接，不再为空；Ch5–Ch18 保持待更新不动。
+- 上下章导航：Ch2“下一章”→ Ch3；Ch3 ↔ Ch4 互链；Ch4“下一章”→ Ch5（待更新，灰掉，与 Ch2 之前的做法一致）。
+- sharecode 必须跟随跳转：目录 → 章节、章节 → 目录、上下章，链接都要带 sharecode（2026-12-08 审计出的旧坑：丢 sharecode 会落到“链接不完整”拦截页，本次不得重犯）。
+- 插图用仓库现有的重画版（12 张，脸已锁定）；音频 321 段在主站部署里能播；译文默认隐藏、马爱农 / 马爱新。
+- 不动 Ch1–Ch2、不动封面、不动译文版本、不动音频语言。只加两章，不改已上线内容。
+
+## 交付
+
+- 主站重新部署后，在任务单 `Delivered` 后追加：部署时间 + 主站目录 Ch3–Ch4 链接实测结果。
+- 按协议：交付前拉一次黑板确认任务单未改；交付附 manifest（沿用 `harry-potter/book2/manifest.json`，如有新增文件须更新）。
+
+## 验收（Muse 验）
+
+- 主站目录 Ch3、Ch4 可点开；`chapter-03.html`、`chapter-04.html` 不再 404。
+- 两章内容：141/180 块、英文逐字与 segmentation 一致、中文默认隐藏、首块音频可播、每章 6 图加载且为重画版（锁定的脸）。
+- Ch1–Ch2 仍正常；sharecode 跳转不断；无可见报错。
+- 通过后本单转 done；重画单 HP-B2-REDRAW-C03C04-20261209 随后一起转 done。
