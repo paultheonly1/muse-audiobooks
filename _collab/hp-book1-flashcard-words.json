@@ -1,0 +1,93 @@
+{
+ "book": "Harry Potter and the Philosopher's Stone (Book 1)",
+ "source": "哈利波特单词卡 space (ha-li-bo-te-dan-ci-qia-di-1-zhang), chapters 1-2 live, 20 cards; chapters 3-17 not built yet",
+ "rule": "Words in this pool count as already taught. Before adding a word to a Book 2 chapter vocab list, check this pool (by lemma) plus the Book 1 reader vocab and earlier Book 2 chapters; if present, do not list it as new vocab.",
+ "updated": "2026-12-09",
+ "chapters_covered": [
+  "chapter1",
+  "chapter2"
+ ],
+ "total": 20,
+ "words": {
+  "mysterious": {
+   "first_chapter": "chapter1",
+   "card_form": "mysterious"
+  },
+  "nonsense": {
+   "first_chapter": "chapter1",
+   "card_form": "nonsense"
+  },
+  "director": {
+   "first_chapter": "chapter1",
+   "card_form": "director"
+  },
+  "beefy": {
+   "first_chapter": "chapter1",
+   "card_form": "beefy"
+  },
+  "mustache": {
+   "first_chapter": "chapter1",
+   "card_form": "mustache"
+  },
+  "crane": {
+   "first_chapter": "chapter1",
+   "card_form": "craning"
+  },
+  "shudder": {
+   "first_chapter": "chapter1",
+   "card_form": "shuddered"
+  },
+  "dull": {
+   "first_chapter": "chapter1",
+   "card_form": "dull"
+  },
+  "hum": {
+   "first_chapter": "chapter1",
+   "card_form": "hummed"
+  },
+  "gossip": {
+   "first_chapter": "chapter1",
+   "card_form": "gossiped"
+  },
+  "knobbly": {
+   "first_chapter": "chapter2",
+   "card_form": "knobbly"
+  },
+  "tantrum": {
+   "first_chapter": "chapter2",
+   "card_form": "tantrum"
+  },
+  "scent": {
+   "first_chapter": "chapter2",
+   "card_form": "scented"
+  },
+  "murmur": {
+   "first_chapter": "chapter2",
+   "card_form": "murmured"
+  },
+  "jab": {
+   "first_chapter": "chapter2",
+   "card_form": "jabbed"
+  },
+  "gasp": {
+   "first_chapter": "chapter2",
+   "card_form": "gasped"
+  },
+  "uncoil": {
+   "first_chapter": "chapter2",
+   "card_form": "uncoiling"
+  },
+  "vanish": {
+   "first_chapter": "chapter2",
+   "card_form": "vanished"
+  },
+  "gibber": {
+   "first_chapter": "chapter2",
+   "card_form": "gibber"
+  },
+  "miserable": {
+   "first_chapter": "chapter2",
+   "card_form": "miserable"
+  }
+ }
+}
