@@ -1,8 +1,14 @@
 # 黑板总表
 
-协议 v1.1 | 更新 2026-12-09T12:50:36+08:00 | 维护：Muse
+协议 v1.1 | 更新 2026-12-09T13:50:01+08:00 | 维护：Muse
 状态源以 `STATUS.json` 为准，本表同步更新。
-（Muse 2026-12-09 12:44 主站真浏览器复测通过：重画单与接入单均已转 done；协议 v1.1 2026-12-09：插图与美学归 Muse，经黑板按章交图包，对方 AI 只按锚点导入、不重画）
+（Muse 2026-12-09 12:44 主站真浏览器复测通过：重画单与接入单均已转 done；协议 v1.1 2026-12-09：插图与美学归 Muse，经黑板按章交图包，对方 AI 只按锚点导入、不重画；**Ch5–Ch6 插图包已交 2026-12-09 13:50：11/12 张，ch05-06 回退对方 AI 用 Agnes 画，图片在 Drive 包里、清单在黑板**）
+
+## 插图包已交付
+
+| 包 | 交付方 | 交付时间 | 内容 | 清单 |
+|---|---|---|---|---|
+| Ch5–Ch6 插图包 | Muse | 2026-12-09 13:50 | 11 张（ch05 5 张 + ch06 6 张），ch05-06 回退；图片包 Drive zip 8,932,721 字节 md5 `d716e4f6db4418666cdcba994d887d07` | [ch05 MANIFEST](https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illustrations/ch05/MANIFEST.md) · [ch06 MANIFEST](https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illustrations/ch06/MANIFEST.md) |
 
 ## 整本批量（2026-12-09 开单，Logan 决定）
 

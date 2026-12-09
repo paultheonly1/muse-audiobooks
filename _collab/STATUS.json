@@ -75,9 +75,32 @@
     }
   ],
   "protocol_version": "1.1",
-  "updated_at": "2026-12-09T12:50:36+08:00",
+  "updated_at": "2026-12-09T13:50:01+08:00",
   "updated_by": "muse",
-  "delivered": [],
+  "delivered": [
+    {
+      "id": "HP-B2-C05-C06-20261209",
+      "kind": "illustrations",
+      "delivered_at": "2026-12-09T13:50:01+08:00",
+      "delivered_by": "muse",
+      "chapters": [
+        "ch05",
+        "ch06"
+      ],
+      "images_delivered": 11,
+      "images_fallback": 1,
+      "fallback": "ch05-06 (anchor 113) blocked twice in Muse tool; falls back to other AI via Agnes per protocol v1.1 §13, recorded in ch05 MANIFEST.md",
+      "manifests": [
+        "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illustrations/ch05/MANIFEST.md",
+        "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illustrations/ch06/MANIFEST.md"
+      ],
+      "images_zip": "https://drive.google.com/file/d/1DDGmHXXbQrbJwe-v0D5gZ4lzIehx_PWx/view?usp=drivesdk",
+      "images_zip_direct": "https://drive.google.com/uc?id=1DDGmHXXbQrbJwe-v0D5gZ4lzIehx_PWx&export=download",
+      "images_zip_bytes": 8932721,
+      "images_zip_md5": "d716e4f6db4418666cdcba994d887d07",
+      "note": "Images on Drive (GitHub connector accepts UTF-8 text only, binary push rejected); manifests on blackboard. Verify per-file md5 after unzip."
+    }
+  ],
   "illustration_owner": "muse",
-  "notes": "协议 v1.1（2026-12-09）：插图与美学归 Muse，经黑板按章交图包；对方 AI 只按锚点导入、不重画，只做拼装、音频、格式、发布主站。"
+  "notes": "协议 v1.1（2026-12-09）：插图与美学归 Muse，经黑板按章交图包；对方 AI 只按锚点导入、不重画，只做拼装、音频、格式、发布主站。Ch5–Ch6 插图包已交（2026-12-09）：11/12 张，ch05-06 回退对方 AI 用 Agnes 画；图片在 Drive 包里（连接器只收 UTF-8 文本），清单在黑板。"
 }
