@@ -21,6 +21,16 @@
       "owner": "other-ai",
       "status": "done",
       "title": "密室 Ch3–Ch4 接入主站阅读器并重新部署"
+    },
+    {
+      "id": "HP-B1-TRANSITION-C11-20261209",
+      "owner": "other-ai",
+      "status": "done",
+      "title": "Book1 Ch11 章节过场接入主站（试点，只做一章）",
+      "due": "2026-12-09 立即",
+      "delivered_at": "2026-12-09T17:37+08:00",
+      "done_at": "2026-12-09T18:58+08:00",
+      "note": "Logan 2026-12-09 18:58 认：sharecode 全程丢失一项不堵本单，全书推广另议；其余验收通过，本单转 done。"
     }
   ],
   "open_tasks": [
@@ -82,7 +92,7 @@
     }
   ],
   "protocol_version": "1.1",
-  "updated_at": "2026-12-09T18:40:09+08:00",
+  "updated_at": "2026-12-09T19:00:00+08:00",
   "updated_by": "muse",
   "delivered": [
     {
@@ -106,15 +116,8 @@
       "images_zip_bytes": 8932721,
       "images_zip_md5": "d716e4f6db4418666cdcba994d887d07",
       "note": "Images on Drive (GitHub connector accepts UTF-8 text only, binary push rejected); manifests on blackboard. Verify per-file md5 after unzip."
-    },
-    {
-      "id": "HP-B1-TRANSITION-C11-20261209",
-      "owner": "other-ai",
-      "status": "delivered",
-      "title": "Book1 Ch11 章节过场接入主站（试点，只做一章）",
-      "due": "2026-12-09 立即"
     }
   ],
   "illustration_owner": "muse",
-  "notes": "协议 v1.1（2026-12-09）：插图与美学归 Muse，经黑板按章交图包；对方 AI 只按锚点导入、不重画，只做拼装、音频、格式、发布主站。Ch5–Ch6 插图包已交（2026-12-09）：11/12 张，ch05-06 回退对方 AI 用 Agnes 画，图片在 Drive 包里、清单在黑板。新增试点 HP-B1-TRANSITION-C11-20261209（2026-12-09 立即，Logan 例外批准今天可接）：Book1 Ch11 章节过场接入主站，只做一章，主图复用已上线 illu/chapter-11/3.png，不用原型新画的够飞贼图。 生词不重复规则（2026-12-09，Logan 立规矩）：生词只讲一次，先查词池，已讲过的不录入；已写入 7 个 HP-B2 任务单（C05-C06 至 C17-C18）。 范围更新（2026-12-09，Logan 决定）：词池跨本——第 1 本讲过的词在第 2 本也算讲过。 第 1 本单词卡词表已上黑板：_collab/hp-book1-flashcard-words.json（第 1–2 章 20 词，词头已还原为原形；第 3–17 章未建，建好后补），并入词池。 HP-B1-TRANSITION-C11 已 delivered（other-ai，2026-12-09 17:37）：chapter-11.html 内联 2.3s 过场，主图复用 illu/chapter-11/3.png，悬念句无剧透，正文 100 块零改动，首次才播/可跳过/减弱 0.3s/默认无声；manifest 见 _collab/manifests/HP-B1-TRANSITION-C11.json，待 Muse verifying。 粘连词修正单 HP-B2-GLUED-WORDS-FIX-20261209 已开（2026-12-09 立即）：18 章修正后 aligned JSON 已覆盖公开仓 harry-potter/book2/segmentation/（中文一字未动，块数仍为 2701），修正表见同目录 glued-words-fix-list.md；认领 HP-B2-C05-C06 之前须先确认本单。"
+  "notes": "协议 v1.1（2026-12-09）：插图与美学归 Muse，经黑板按章交图包；对方 AI 只按锚点导入、不重画，只做拼装、音频、格式、发布主站。Ch5–Ch6 插图包已交（2026-12-09）：11/12 张，ch05-06 回退对方 AI 用 Agnes 画，图片在 Drive 包里、清单在黑板。新增试点 HP-B1-TRANSITION-C11-20261209（2026-12-09 立即，Logan 例外批准今天可接）：Book1 Ch11 章节过场接入主站，只做一章，主图复用已上线 illu/chapter-11/3.png，不用原型新画的够飞贼图。 生词不重复规则（2026-12-09，Logan 立规矩）：生词只讲一次，先查词池，已讲过的不录入；已写入 7 个 HP-B2 任务单（C05-C06 至 C17-C18）。 范围更新（2026-12-09，Logan 决定）：词池跨本——第 1 本讲过的词在第 2 本也算讲过。 第 1 本单词卡词表已上黑板：_collab/hp-book1-flashcard-words.json（第 1–2 章 20 词，词头已还原为原形；第 3–17 章未建，建好后补），并入词池。 HP-B1-TRANSITION-C11 已 done（other-ai 交付 2026-12-09 17:37，Muse 18:44 真浏览器复测，Logan 18:58 认：sharecode 一项不堵本单）：chapter-11.html 内联 2.3s 过场，主图复用 illu/chapter-11/3.png，悬念句无剧透，正文 100 块零改动，首次才播/可跳过/减弱 0.3s/默认无声；manifest 见 _collab/manifests/HP-B1-TRANSITION-C11.json；全书推广另议。 粘连词修正单 HP-B2-GLUED-WORDS-FIX-20261209 已开（2026-12-09 立即）：18 章修正后 aligned JSON 已覆盖公开仓 harry-potter/book2/segmentation/（中文一字未动，块数仍为 2701），修正表见同目录 glued-words-fix-list.md；认领 HP-B2-C05-C06 之前须先确认本单。"
 }

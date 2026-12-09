@@ -3,7 +3,7 @@ id: HP-B1-TRANSITION-C11-20261209
 project: harry-potter-book1
 title: Book1 Ch11 章节过场接入主站（试点，只做一章）
 owner: other-ai
-status: delivered
+status: done
 created: 2026-12-09
 due: 2026-12-09 立即
 ---
@@ -85,4 +85,5 @@ due: 2026-12-09 立即
   - ❌ sharecode 未保留：仅初始目录 URL 带 `sharecode=OXSPFZN3DD`；进章节后 URL 为 `chapter-11.html?v=6252f943`（无 sharecode），章节→目录为 `index.html?goto=12&v=6252f943`，上下章链接亦无。访问本身仍可用（可能依赖 localStorage）；第 10、12 章同样丢失，看似全站性问题，非过场特有。另：全部链接仍带 `?v=6252f943`（旧版本号，任务单所列版本），新过场实际已上线，版本号未提升。
 - 问题：
   - 总体：过场本身工作正常；6 个验收项中 4 项通过，2 项未测（精确时长、播放中跳过），1 项不通过（sharecode 全程保留）。另减弱动效（0.3 秒）本次未测。
-  - 状态保持 delivered，不转 done，等 Logan 决定：回炉修（sharecode + 版本号）还是接受。
+  - 当时状态保持 delivered，未转 done，等 Logan 决定：回炉修（sharecode + 版本号）还是接受。
+- Logan 2026-12-09 18:58 CST 认：sharecode 全程丢失一项不堵本单，全书推广另议；其余验收通过，本单转 done。
