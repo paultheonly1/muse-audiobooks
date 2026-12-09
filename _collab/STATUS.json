@@ -7,16 +7,23 @@
       "owner": "other-ai",
       "status": "done",
       "title": "密室 Ch3–Ch4 章节页 + 音频"
-    }
-  ],
-  "open_tasks": [
+    },
     {
       "due": "2026-12-09 20:00 CST",
       "id": "HP-B2-REDRAW-C03C04-20261209",
       "owner": "other-ai",
-      "status": "verifying",
+      "status": "done",
       "title": "密室 Ch3–Ch4 插图按肖像包重画（12 张）"
     },
+    {
+      "due": "2026-12-09 立即",
+      "id": "HP-B2-INTEGRATE-C03C04-20261209",
+      "owner": "other-ai",
+      "status": "done",
+      "title": "密室 Ch3–Ch4 接入主站阅读器并重新部署"
+    }
+  ],
+  "open_tasks": [
     {
       "due": "无固定截止（有精力时认领，连续做）",
       "id": "HP-B2-C05-C06-20261209",
@@ -68,15 +75,7 @@
     }
   ],
   "protocol_version": "1.0",
-  "updated_at": "2026-12-09T12:40:08+08:00",
+  "updated_at": "2026-12-09T12:46:16+08:00",
   "updated_by": "muse",
-  "delivered": [
-    {
-      "id": "HP-B2-INTEGRATE-C03C04-20261209",
-      "owner": "other-ai",
-      "status": "delivered",
-      "due": "2026-12-09 立即",
-      "title": "密室 Ch3–Ch4 接入主站阅读器并重新部署"
-    }
-  ]
+  "delivered": []
 }

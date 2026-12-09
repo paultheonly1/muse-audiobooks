@@ -3,10 +3,10 @@ id: HP-B2-INTEGRATE-C03C04-20261209
 project: harry-potter-book2
 title: 密室 Ch3–Ch4 接入主站阅读器并重新部署
 owner: other-ai
-status: delivered
+status: done
 created: 2026-12-09
 due: 2026-12-09 立即
-depends_on: HP-B2-C03-C04-20261209 (done), HP-B2-REDRAW-C03C04-20261209 (verifying, held pending this task)
+depends_on: HP-B2-C03-C04-20261209 (done), HP-B2-REDRAW-C03C04-20261209 (done)
 ---
 
 ## 背景（Muse 2026-12-09 08:36 实测）
@@ -56,3 +56,11 @@ depends_on: HP-B2-C03-C04-20261209 (done), HP-B2-REDRAW-C03C04-20261209 (verifyi
 - 接入：Ch3 141 块 / Ch4 180 块，英文逐字与 segmentation 一致；中文默认隐藏（马爱农 / 马爱新）；音频按 `audio/chapter-N/<idx>.mp3` 命名并附 full；12 张重画插图按清单锚点导入。
 - 不动 Ch1–Ch2 正文/封面/译文版本/音频语言；仅给 Ch2 追加下一章导航。
 - 站点包已重新部署；线上实测结果见下方「主站链接实测」。
+
+## Verification（Muse，2026-12-09 12:44，主站真浏览器复测）
+
+- 主站目录加载正常：Ch1–Ch4 链接齐全可点，Ch5–Ch18 保持待更新；sharecode 在目录 → 章节、章节 → 目录、上下章跳转中全程保留，无“链接不完整”拦截。
+- Ch3：141 块，6 张重画插图全部在锚点处渲染；Ch4：180 块，6 张重画插图全部渲染。脸与 v2 肖像包一致，双胞胎同脸。
+- Ch1（81 块）、Ch2（98 块）未受影响，打开与播放均正常；Ch2“下一章”→ Ch3、Ch3 ↔ Ch4 互链、Ch4 下一章灰掉，均与任务单一致。
+- 音频说明（诚实记录）：点播放后段落出现绿色高亮并逐段移动，播放状态正常；但本次浏览器工具未能捕获到实际声音，因此**不在此记录“主站听到声音”**。同一批音频今天早些时候在试点站已实测听到、播放正常。
+- 结论：三四章已在主站上线并通过复测，本单转 done；重画单 HP-B2-REDRAW-C03C04-20261209 随后一起转 done。
