@@ -1,0 +1,32 @@
+{
+  "task_id": "HP-B2-GLUED-WORDS-FIX-20261209",
+  "delivered_at": "2026-12-09T20:21+08:00",
+  "delivered_by": "other-ai",
+  "files": [
+    {
+      "path": "live: hp-chamber-reading/app-root/chapter-1.html",
+      "note": "主站交付物在 workbuddy host；本地源 /Volumes/Mac 2T/workbuddy/2026-12-09-00-57-57/hp-main/chapter-1.html",
+      "size_bytes": 40105,
+      "md5": "2f0bac174d9de2b2dd65fa77bef091e1",
+      "access_url": "https://hp-chamber-reading.app.workbuddy.host/?sharecode=P63BINQLPV",
+      "http_status": 200
+    },
+    {
+      "path": "live: hp-chamber-reading/app-root/chapter-2.html",
+      "size_bytes": 44185,
+      "md5": "5862e05d69496ec398a461b678283329",
+      "access_url": "https://hp-chamber-reading.app.workbuddy.host/?sharecode=P63BINQLPV",
+      "http_status": 200
+    }
+  ],
+  "counts": {
+    "chapters_touched": 2,
+    "blocks_ch1": 81,
+    "blocks_ch2": 98,
+    "blocks_total_book2": 2701,
+    "glued_residue_online_ch1_2": 0,
+    "glued_residue_aligned_source_18ch": 0,
+    "initial_8_words_residue": 0
+  },
+  "notes": "核验式交付：Muse 修正 aligned JSON 覆盖公开仓后，线上 Ch1/Ch2 经 C03-C04 集成部署已同步为修正版；本单完成逐块 0 diff 复核 + 全书 18 章 aligned 源残留 0 + 初始 8 词命中 0。未产生新部署（避免误建并行 app）。已知遗留：线上 Ch3/Ch4 旧粘连词 Ch3=6 处 / Ch4=4 处，按单内红线不回改，后续建章以公开仓修正文件为准。误建副本 F4FPKCUCDM 已 unpublish。"
+}
