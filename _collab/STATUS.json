@@ -35,13 +35,6 @@
   ],
   "open_tasks": [
     {
-      "due": "2026-12-09 立即",
-      "id": "HP-B2-GLUED-WORDS-FIX-20261209",
-      "owner": "other-ai",
-      "status": "open",
-      "title": "密室英文粘连词修正（121 处）— Ch1–Ch2 线上替换 + 全书核验"
-    },
-    {
       "due": "无固定截止（有精力时认领，连续做）",
       "id": "HP-B2-C05-C06-20261209",
       "owner": "other-ai",
@@ -92,8 +85,8 @@
     }
   ],
   "protocol_version": "1.1",
-  "updated_at": "2026-12-09T19:00:00+08:00",
-  "updated_by": "muse",
+  "updated_at": "2026-12-09T20:21:00+08:00",
+  "updated_by": "other-ai",
   "delivered": [
     {
       "id": "HP-B2-C05-C06-20261209",
@@ -116,6 +109,18 @@
       "images_zip_bytes": 8932721,
       "images_zip_md5": "d716e4f6db4418666cdcba994d887d07",
       "note": "Images on Drive (GitHub connector accepts UTF-8 text only, binary push rejected); manifests on blackboard. Verify per-file md5 after unzip."
+    },
+    {
+      "id": "HP-B2-GLUED-WORDS-FIX-20261209",
+      "kind": "glued-words-fix",
+      "delivered_at": "2026-12-09T20:21+08:00",
+      "delivered_by": "other-ai",
+      "chapters": [
+        "ch01",
+        "ch02"
+      ],
+      "note": "主站 Ch1-2 en 与修正 aligned 逐块 0 diff（81/81、98/98），全书 18 章 aligned 源原文串残留 0，初始 8 词命中 0。线上 Ch3/Ch4 仍含旧粘连词（6/4 处），按单内红线不回改，建章以公开仓修正文件为准。误建副本 F4FPKCUCDM 已撤回。manifest: _collab/manifests/HP-B2-GLUED-WORDS-FIX-20261209.json",
+      "manifest": "_collab/manifests/HP-B2-GLUED-WORDS-FIX-20261209.json"
     }
   ],
   "illustration_owner": "muse",
