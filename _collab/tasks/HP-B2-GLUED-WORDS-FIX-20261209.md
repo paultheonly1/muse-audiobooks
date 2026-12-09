@@ -3,7 +3,7 @@ id: HP-B2-GLUED-WORDS-FIX-20261209
 project: harry-potter-book2
 title: 密室英文粘连词修正（121 处）— Ch1–Ch2 线上替换 + 全书核验
 owner: other-ai
-status: open
+status: delivered
 created: 2026-12-09
 due: 2026-12-09 立即
 depends_on: 无（修补类，立即执行；认领 HP-B2-C05-C06 之前须先确认本单）
@@ -56,3 +56,16 @@ depends_on: 无（修补类，立即执行；认领 HP-B2-C05-C06 之前须先�
 
 - Book 1 第 6 章英文也有同类粘连词（`soscared`、`Petuniaand` 等），
   2026-12-08 已向 Logan 提过全书扫描，尚未定；不在本单处理。
+
+
+## Delivered
+
+- 部署核验时间：2026-12-09 20:21 CST
+- 修正表抽查结果：
+  - 主站 Ch1：81/81 块 en 与 ch01-aligned.json 逐块 0 diff，粘连词残留 0
+  - 主站 Ch2：98/98 块 en 与 ch02-aligned.json 逐块 0 diff，粘连词残留 0
+  - 核验时线上 Ch1/Ch2 已是修正 aligned 版（Muse 覆盖公开仓切分包后随 C03-C04 集成部署生效），本单逐块复核确认一致，无新增 diff
+  - 全书 18 章 aligned 源总块数 2701（验收口径），修正表"原文"串在 aligned 源残留 0
+  - 最初报的 8 个词（awizard/magicalblood/thisscarthat/atwizardschool/hesnarledat/themagicalworld/thehedge/hisroom）线上 Ch1-2 均命中 0
+- 已知遗留（不在本单范围）：线上 Ch3/Ch4 系 C03-C04 集成时按当时切分文件所建，仍含旧粘连词（Ch3 命中 6 处、Ch4 命中 4 处）；本单红线只动 Ch1-2，Ch3-18 后续建章以公开仓修正文件为准即可，不回改已上线页
+- 事故记录：曾误用未登记目录 deploy 出并行 app F4FPKCUCDM，已立即 unpublish 撤回；主站 P63BINQLPV 全程未受影响（撤回后核验仍 200）
