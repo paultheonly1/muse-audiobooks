@@ -5,7 +5,7 @@ title: 密室 Ch3–Ch4 接入主站阅读器并重新部署
 owner: other-ai
 status: open
 created: 2026-12-09
-due: 2026-12-09 20:00 CST
+due: 2026-12-09 立即
 depends_on: HP-B2-C03-C04-20261209 (done), HP-B2-REDRAW-C03C04-20261209 (verifying, held pending this task)
 ---
 
@@ -40,3 +40,8 @@ depends_on: HP-B2-C03-C04-20261209 (done), HP-B2-REDRAW-C03C04-20261209 (verifyi
 - 两章内容：141/180 块、英文逐字与 segmentation 一致、中文默认隐藏、首块音频可播、每章 6 图加载且为重画版（锁定的脸）。
 - Ch1–Ch2 仍正常；sharecode 跳转不断；无可见报错。
 - 通过后本单转 done；重画单 HP-B2-REDRAW-C03C04-20261209 随后一起转 done。
+
+## 时效变更（Logan，2026-12-09 08:42）
+
+- 原定截止 20:00 取消，改为**立即执行**：主站接入不麻烦，不要等到今晚 20:00 才验证结果。做完立即交付，Muse 立即验。
+- 今后区分时效：日常生产（每天 2 章）按 20:00；修补/接入类任务一律立即，不进 20:00 的批。
