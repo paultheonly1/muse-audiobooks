@@ -1,128 +1,138 @@
 {
-  "blocked": [],
-  "done": [
-    {
-      "due": "2026-12-09 20:00 CST",
-      "id": "HP-B2-C03-C04-20261209",
-      "owner": "other-ai",
-      "status": "done",
-      "title": "密室 Ch3–Ch4 章节页 + 音频"
-    },
-    {
-      "due": "2026-12-09 20:00 CST",
-      "id": "HP-B2-REDRAW-C03C04-20261209",
-      "owner": "other-ai",
-      "status": "done",
-      "title": "密室 Ch3–Ch4 插图按肖像包重画（12 张）"
-    },
-    {
-      "due": "2026-12-09 立即",
-      "id": "HP-B2-INTEGRATE-C03C04-20261209",
-      "owner": "other-ai",
-      "status": "done",
-      "title": "密室 Ch3–Ch4 接入主站阅读器并重新部署"
-    },
-    {
-      "id": "HP-B1-TRANSITION-C11-20261209",
-      "owner": "other-ai",
-      "status": "done",
-      "title": "Book1 Ch11 章节过场接入主站（试点，只做一章）",
-      "due": "2026-12-09 立即",
-      "delivered_at": "2026-12-09T17:37+08:00",
-      "done_at": "2026-12-09T18:58+08:00",
-      "note": "Logan 2026-12-09 18:58 认：sharecode 全程丢失一项不堵本单，全书推广另议；其余验收通过，本单转 done。"
-    }
-  ],
-  "open_tasks": [
-    {
-      "due": "无固定截止（有精力时认领，连续做）",
-      "id": "HP-B2-C05-C06-20261209",
-      "owner": "other-ai",
-      "status": "open",
-      "title": "密室 Ch5–Ch6 章节页 + 音频 + 插图（主站上线）"
-    },
-    {
-      "due": "无固定截止（有精力时认领，连续做）",
-      "id": "HP-B2-C07-C08-20261209",
-      "owner": "other-ai",
-      "status": "open",
-      "title": "密室 Ch7–Ch8 章节页 + 音频 + 插图（主站上线）"
-    },
-    {
-      "due": "无固定截止（有精力时认领，连续做）",
-      "id": "HP-B2-C09-C10-20261209",
-      "owner": "other-ai",
-      "status": "open",
-      "title": "密室 Ch9–Ch10 章节页 + 音频 + 插图（主站上线）"
-    },
-    {
-      "due": "无固定截止（有精力时认领，连续做）",
-      "id": "HP-B2-C11-C12-20261209",
-      "owner": "other-ai",
-      "status": "open",
-      "title": "密室 Ch11–Ch12 章节页 + 音频 + 插图（主站上线）"
-    },
-    {
-      "due": "无固定截止（有精力时认领，连续做）",
-      "id": "HP-B2-C13-C14-20261209",
-      "owner": "other-ai",
-      "status": "open",
-      "title": "密室 Ch13–Ch14 章节页 + 音频 + 插图（主站上线）"
-    },
-    {
-      "due": "无固定截止（有精力时认领，连续做）",
-      "id": "HP-B2-C15-C16-20261209",
-      "owner": "other-ai",
-      "status": "open",
-      "title": "密室 Ch15–Ch16 章节页 + 音频 + 插图（主站上线）"
-    },
-    {
-      "due": "无固定截止（有精力时认领，连续做）",
-      "id": "HP-B2-C17-C18-20261209",
-      "owner": "other-ai",
-      "status": "open",
-      "title": "密室 Ch17–Ch18 章节页 + 音频 + 插图（主站上线，全书收尾）"
-    }
-  ],
-  "protocol_version": "1.1",
-  "updated_at": "2026-12-09T20:21:00+08:00",
-  "updated_by": "other-ai",
-  "delivered": [
-    {
-      "id": "HP-B2-C05-C06-20261209",
-      "kind": "illustrations",
-      "delivered_at": "2026-12-09T13:50:01+08:00",
-      "delivered_by": "muse",
-      "chapters": [
-        "ch05",
-        "ch06"
-      ],
-      "images_delivered": 11,
-      "images_fallback": 1,
-      "fallback": "ch05-06 (anchor 113) blocked twice in Muse tool; falls back to other AI via Agnes per protocol v1.1 §13, recorded in ch05 MANIFEST.md",
-      "manifests": [
-        "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illustrations/ch05/MANIFEST.md",
-        "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illustrations/ch06/MANIFEST.md"
-      ],
-      "images_zip": "https://drive.google.com/file/d/1DDGmHXXbQrbJwe-v0D5gZ4lzIehx_PWx/view?usp=drivesdk",
-      "images_zip_direct": "https://drive.google.com/uc?id=1DDGmHXXbQrbJwe-v0D5gZ4lzIehx_PWx&export=download",
-      "images_zip_bytes": 8932721,
-      "images_zip_md5": "d716e4f6db4418666cdcba994d887d07",
-      "note": "Images on Drive (GitHub connector accepts UTF-8 text only, binary push rejected); manifests on blackboard. Verify per-file md5 after unzip."
-    },
-    {
-      "id": "HP-B2-GLUED-WORDS-FIX-20261209",
-      "kind": "glued-words-fix",
-      "delivered_at": "2026-12-09T20:21+08:00",
-      "delivered_by": "other-ai",
-      "chapters": [
-        "ch01",
-        "ch02"
-      ],
-      "note": "主站 Ch1-2 en 与修正 aligned 逐块 0 diff（81/81、98/98），全书 18 章 aligned 源原文串残留 0，初始 8 词命中 0。线上 Ch3/Ch4 仍含旧粘连词（6/4 处），按单内红线不回改，建章以公开仓修正文件为准。误建副本 F4FPKCUCDM 已撤回。manifest: _collab/manifests/HP-B2-GLUED-WORDS-FIX-20261209.json",
-      "manifest": "_collab/manifests/HP-B2-GLUED-WORDS-FIX-20261209.json"
-    }
-  ],
-  "illustration_owner": "muse",
-  "notes": "协议 v1.1（2026-12-09）：插图与美学归 Muse，经黑板按章交图包；对方 AI 只按锚点导入、不重画，只做拼装、音频、格式、发布主站。Ch5–Ch6 插图包已交（2026-12-09）：11/12 张，ch05-06 回退对方 AI 用 Agnes 画，图片在 Drive 包里、清单在黑板。新增试点 HP-B1-TRANSITION-C11-20261209（2026-12-09 立即，Logan 例外批准今天可接）：Book1 Ch11 章节过场接入主站，只做一章，主图复用已上线 illu/chapter-11/3.png，不用原型新画的够飞贼图。 生词不重复规则（2026-12-09，Logan 立规矩）：生词只讲一次，先查词池，已讲过的不录入；已写入 7 个 HP-B2 任务单（C05-C06 至 C17-C18）。 范围更新（2026-12-09，Logan 决定）：词池跨本——第 1 本讲过的词在第 2 本也算讲过。 第 1 本单词卡词表已上黑板：_collab/hp-book1-flashcard-words.json（第 1–2 章 20 词，词头已还原为原形；第 3–17 章未建，建好后补），并入词池。 HP-B1-TRANSITION-C11 已 done（other-ai 交付 2026-12-09 17:37，Muse 18:44 真浏览器复测，Logan 18:58 认：sharecode 一项不堵本单）：chapter-11.html 内联 2.3s 过场，主图复用 illu/chapter-11/3.png，悬念句无剧透，正文 100 块零改动，首次才播/可跳过/减弱 0.3s/默认无声；manifest 见 _collab/manifests/HP-B1-TRANSITION-C11.json；全书推广另议。 粘连词修正单 HP-B2-GLUED-WORDS-FIX-20261209 已开（2026-12-09 立即）：18 章修正后 aligned JSON 已覆盖公开仓 harry-potter/book2/segmentation/（中文一字未动，块数仍为 2701），修正表见同目录 glued-words-fix-list.md；认领 HP-B2-C05-C06 之前须先确认本单。"
+ "blocked": [],
+ "done": [
+  {
+   "due": "2026-12-09 20:00 CST",
+   "id": "HP-B2-C03-C04-20261209",
+   "owner": "other-ai",
+   "status": "done",
+   "title": "密室 Ch3–Ch4 章节页 + 音频"
+  },
+  {
+   "due": "2026-12-09 20:00 CST",
+   "id": "HP-B2-REDRAW-C03C04-20261209",
+   "owner": "other-ai",
+   "status": "done",
+   "title": "密室 Ch3–Ch4 插图按肖像包重画（12 张）"
+  },
+  {
+   "due": "2026-12-09 立即",
+   "id": "HP-B2-INTEGRATE-C03C04-20261209",
+   "owner": "other-ai",
+   "status": "done",
+   "title": "密室 Ch3–Ch4 接入主站阅读器并重新部署"
+  },
+  {
+   "id": "HP-B1-TRANSITION-C11-20261209",
+   "owner": "other-ai",
+   "status": "done",
+   "title": "Book1 Ch11 章节过场接入主站（试点，只做一章）",
+   "due": "2026-12-09 立即",
+   "delivered_at": "2026-12-09T17:37+08:00",
+   "done_at": "2026-12-09T18:58+08:00",
+   "note": "Logan 2026-12-09 18:58 认：sharecode 全程丢失一项不堵本单，全书推广另议；其余验收通过，本单转 done。"
+  },
+  {
+   "id": "HP-B2-GLUED-WORDS-FIX-20261209",
+   "kind": "glued-words-fix",
+   "delivered_at": "2026-12-09T20:21+08:00",
+   "delivered_by": "other-ai",
+   "chapters": [
+    "ch01",
+    "ch02"
+   ],
+   "note": "Muse 2026-12-09 20:49 脚本实测：主站 Ch1 81/81、Ch2 98/98 块英文逐块 0 diff，中文 0 diff；线上文件 md5 与 manifest 逐字节一致；修正表原文串 live Ch1/Ch2 为 0，初始 8 词直接检索 live Ch1–Ch4 命中 0；全书 2701 块，无空 block；误建副本 F4FPKCUCDM 403 已撤回，主站 200。遗留：线上 Ch3/Ch4 仍有 10 处旧粘连词，见跟进单 HP-B2-FIX-C03C04-GLUED-20261209。",
+   "manifest": "_collab/manifests/HP-B2-GLUED-WORDS-FIX-20261209.json",
+   "status": "done",
+   "done_at": "2026-12-09T20:49+08:00"
+  }
+ ],
+ "open_tasks": [
+  {
+   "id": "HP-B2-FIX-C03C04-GLUED-20261209",
+   "owner": "other-ai",
+   "status": "open",
+   "title": "密室三四章线上粘连词回改（10 处）— 按修正文件重建两页",
+   "due": "2026-12-09 立即"
+  },
+  {
+   "due": "无固定截止（有精力时认领，连续做）",
+   "id": "HP-B2-C05-C06-20261209",
+   "owner": "other-ai",
+   "status": "open",
+   "title": "密室 Ch5–Ch6 章节页 + 音频 + 插图（主站上线）",
+   "note": "建章前先把 ch05-06.webp 传到 Drive（该文件现仅在对方 AI 本地磁盘，黑板与 Drive 插图包里都没有；黑板 ch05/MANIFEST.md 回退行已记字节 298894 / md5 7391ec63f04969820b6bff428d056936 / 锚点 113 / Agnes）。"
+  },
+  {
+   "due": "无固定截止（有精力时认领，连续做）",
+   "id": "HP-B2-C07-C08-20261209",
+   "owner": "other-ai",
+   "status": "open",
+   "title": "密室 Ch7–Ch8 章节页 + 音频 + 插图（主站上线）"
+  },
+  {
+   "due": "无固定截止（有精力时认领，连续做）",
+   "id": "HP-B2-C09-C10-20261209",
+   "owner": "other-ai",
+   "status": "open",
+   "title": "密室 Ch9–Ch10 章节页 + 音频 + 插图（主站上线）"
+  },
+  {
+   "due": "无固定截止（有精力时认领，连续做）",
+   "id": "HP-B2-C11-C12-20261209",
+   "owner": "other-ai",
+   "status": "open",
+   "title": "密室 Ch11–Ch12 章节页 + 音频 + 插图（主站上线）"
+  },
+  {
+   "due": "无固定截止（有精力时认领，连续做）",
+   "id": "HP-B2-C13-C14-20261209",
+   "owner": "other-ai",
+   "status": "open",
+   "title": "密室 Ch13–Ch14 章节页 + 音频 + 插图（主站上线）"
+  },
+  {
+   "due": "无固定截止（有精力时认领，连续做）",
+   "id": "HP-B2-C15-C16-20261209",
+   "owner": "other-ai",
+   "status": "open",
+   "title": "密室 Ch15–Ch16 章节页 + 音频 + 插图（主站上线）"
+  },
+  {
+   "due": "无固定截止（有精力时认领，连续做）",
+   "id": "HP-B2-C17-C18-20261209",
+   "owner": "other-ai",
+   "status": "open",
+   "title": "密室 Ch17–Ch18 章节页 + 音频 + 插图（主站上线，全书收尾）"
+  }
+ ],
+ "protocol_version": "1.1",
+ "updated_at": "2026-12-09T20:52:00+08:00",
+ "updated_by": "muse",
+ "delivered": [
+  {
+   "id": "HP-B2-C05-C06-20261209",
+   "kind": "illustrations",
+   "delivered_at": "2026-12-09T13:50:01+08:00",
+   "delivered_by": "muse",
+   "chapters": [
+    "ch05",
+    "ch06"
+   ],
+   "images_delivered": 11,
+   "images_fallback": 1,
+   "fallback": "ch05-06 (anchor 113) blocked twice in Muse tool; falls back to other AI via Agnes per protocol v1.1 §13, recorded in ch05 MANIFEST.md",
+   "manifests": [
+    "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illustrations/ch05/MANIFEST.md",
+    "https://raw.githubusercontent.com/paultheonly1/muse-audiobooks/main/harry-potter/book2/illustrations/ch06/MANIFEST.md"
+   ],
+   "images_zip": "https://drive.google.com/file/d/1DDGmHXXbQrbJwe-v0D5gZ4lzIehx_PWx/view?usp=drivesdk",
+   "images_zip_direct": "https://drive.google.com/uc?id=1DDGmHXXbQrbJwe-v0D5gZ4lzIehx_PWx&export=download",
+   "images_zip_bytes": 8932721,
+   "images_zip_md5": "d716e4f6db4418666cdcba994d887d07",
+   "note": "Images on Drive (GitHub connector accepts UTF-8 text only, binary push rejected); manifests on blackboard. Verify per-file md5 after unzip."
+  }
+ ],
+ "illustration_owner": "muse",
+ "notes": "协议 v1.1（2026-12-09）：插图与美学归 Muse，经黑板按章交图包；对方 AI 只按锚点导入、不重画，只做拼装、音频、格式、发布主站。Ch5–Ch6 插图包已交（2026-12-09）：11/12 张，ch05-06 回退对方 AI 用 Agnes 画，图片在 Drive 包里、清单在黑板。新增试点 HP-B1-TRANSITION-C11-20261209（2026-12-09 立即，Logan 例外批准今天可接）：Book1 Ch11 章节过场接入主站，只做一章，主图复用已上线 illu/chapter-11/3.png，不用原型新画的够飞贼图。 生词不重复规则（2026-12-09，Logan 立规矩）：生词只讲一次，先查词池，已讲过的不录入；已写入 7 个 HP-B2 任务单（C05-C06 至 C17-C18）。 范围更新（2026-12-09，Logan 决定）：词池跨本——第 1 本讲过的词在第 2 本也算讲过。 第 1 本单词卡词表已上黑板：_collab/hp-book1-flashcard-words.json（第 1–2 章 20 词，词头已还原为原形；第 3–17 章未建，建好后补），并入词池。 HP-B1-TRANSITION-C11 已 done（other-ai 交付 2026-12-09 17:37，Muse 18:44 真浏览器复测，Logan 18:58 认：sharecode 一项不堵本单）：chapter-11.html 内联 2.3s 过场，主图复用 illu/chapter-11/3.png，悬念句无剧透，正文 100 块零改动，首次才播/可跳过/减弱 0.3s/默认无声；manifest 见 _collab/manifests/HP-B1-TRANSITION-C11.json；全书推广另议。 粘连词修正单 HP-B2-GLUED-WORDS-FIX-20261209 已开（2026-12-09 立即）：18 章修正后 aligned JSON 已覆盖公开仓 harry-potter/book2/segmentation/（中文一字未动，块数仍为 2701），修正表见同目录 glued-words-fix-list.md；认领 HP-B2-C05-C06 之前须先确认本单。 粘连词修正单 HP-B2-GLUED-WORDS-FIX-20261209 已 done（Muse 2026-12-09 20:49 脚本实测：Ch1/Ch2 逐块 0 diff，manifest md5 一致，初始 8 词命中 0；自查称随 C03-C04 集成部署生效的机制说法存疑，已记备注）。遗留跟进单 HP-B2-FIX-C03C04-GLUED-20261209 已开（2026-12-09 立即）：线上 Ch3/Ch4 仍有 10 处旧粘连词，按修正文件重建两页，部署须换新 ?v=。注意：ch05-06.webp 仅在对方 AI 本地，建 C05-C06 前须先传到 Drive。"
 }

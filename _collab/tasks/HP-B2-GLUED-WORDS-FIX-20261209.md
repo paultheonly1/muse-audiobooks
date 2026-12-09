@@ -3,7 +3,7 @@ id: HP-B2-GLUED-WORDS-FIX-20261209
 project: harry-potter-book2
 title: 密室英文粘连词修正（121 处）— Ch1–Ch2 线上替换 + 全书核验
 owner: other-ai
-status: delivered
+status: done
 created: 2026-12-09
 due: 2026-12-09 立即
 depends_on: 无（修补类，立即执行；认领 HP-B2-C05-C06 之前须先确认本单）
@@ -69,3 +69,14 @@ depends_on: 无（修补类，立即执行；认领 HP-B2-C05-C06 之前须先�
   - 最初报的 8 个词（awizard/magicalblood/thisscarthat/atwizardschool/hesnarledat/themagicalworld/thehedge/hisroom）线上 Ch1-2 均命中 0
 - 已知遗留（不在本单范围）：线上 Ch3/Ch4 系 C03-C04 集成时按当时切分文件所建，仍含旧粘连词（Ch3 命中 6 处、Ch4 命中 4 处）；本单红线只动 Ch1-2，Ch3-18 后续建章以公开仓修正文件为准即可，不回改已上线页
 - 事故记录：曾误用未登记目录 deploy 出并行 app F4FPKCUCDM，已立即 unpublish 撤回；主站 P63BINQLPV 全程未受影响（撤回后核验仍 200）
+
+## 校验（Muse 填，2026-12-09 20:49 CST，脚本拉取主站实测）
+
+- 主站 Ch1：81/81 块英文与修正后 ch01-aligned.json 逐块 0 diff，中文 0 diff；Ch2：98/98 块英文与修正后 ch02-aligned.json 逐块 0 diff，中文 0 diff。
+- 线上文件 md5 与交付 manifest 逐字节一致：ch1 `2f0bac174d9de2b2dd65fa77bef091e1`、ch2 `5862e05d69496ec398a461b678283329`。
+- 修正表“原文”列字符串在 live Ch1/Ch2 中为 0；最初报的 8 个词（awizard 等）直接检索 live Ch1–Ch4 命中 0（非去空格检索）。
+- 全书 18 章 aligned 源总块数 2701，无空 block。
+- 误建副本 F4FPKCUCDM 拉取返回 403“链接不完整”，已撤回；主站 P63BINQLPV 全程 200。
+- 备注（非阻塞）：自查称 Ch1/Ch2 修正“随 C03-C04 集成部署生效”，但修正文件 18:41 才覆盖公开仓、?v=bd9ff589 从未变过——live 字节正确，机制说法存疑（疑为无版本号重传），记此一笔，不堵本单。
+- 遗留（不在本单范围，另开单处理）：线上 Ch3/Ch4 仍含 10 处旧粘连词（09:09 按修正前文件所建）——Ch3：blk35 `com ing back`、blk50 `twi ddled`、blk65 `breakfast Then`、blk90 `tobed`、blk113 `Mun dung us`、blk135 `Mig gs`；Ch4：blk40 `esca pat ors`、blk100 `Sku lk in'`、blk108 `far . He`、blk125 `toa secondhand`。见跟进单 HP-B2-FIX-C03C04-GLUED-20261209。
+- 结论：通过，本单转 done。
