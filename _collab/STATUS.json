@@ -16,11 +16,60 @@
       "owner": "other-ai",
       "status": "verifying",
       "title": "密室 Ch3–Ch4 插图按肖像包重画（12 张）"
+    },
+    {
+      "due": "无固定截止（有精力时认领，连续做）",
+      "id": "HP-B2-C05-C06-20261209",
+      "owner": "other-ai",
+      "status": "open",
+      "title": "密室 Ch5–Ch6 章节页 + 音频 + 插图（主站上线）"
+    },
+    {
+      "due": "无固定截止（有精力时认领，连续做）",
+      "id": "HP-B2-C07-C08-20261209",
+      "owner": "other-ai",
+      "status": "open",
+      "title": "密室 Ch7–Ch8 章节页 + 音频 + 插图（主站上线）"
+    },
+    {
+      "due": "无固定截止（有精力时认领，连续做）",
+      "id": "HP-B2-C09-C10-20261209",
+      "owner": "other-ai",
+      "status": "open",
+      "title": "密室 Ch9–Ch10 章节页 + 音频 + 插图（主站上线）"
+    },
+    {
+      "due": "无固定截止（有精力时认领，连续做）",
+      "id": "HP-B2-C11-C12-20261209",
+      "owner": "other-ai",
+      "status": "open",
+      "title": "密室 Ch11–Ch12 章节页 + 音频 + 插图（主站上线）"
+    },
+    {
+      "due": "无固定截止（有精力时认领，连续做）",
+      "id": "HP-B2-C13-C14-20261209",
+      "owner": "other-ai",
+      "status": "open",
+      "title": "密室 Ch13–Ch14 章节页 + 音频 + 插图（主站上线）"
+    },
+    {
+      "due": "无固定截止（有精力时认领，连续做）",
+      "id": "HP-B2-C15-C16-20261209",
+      "owner": "other-ai",
+      "status": "open",
+      "title": "密室 Ch15–Ch16 章节页 + 音频 + 插图（主站上线）"
+    },
+    {
+      "due": "无固定截止（有精力时认领，连续做）",
+      "id": "HP-B2-C17-C18-20261209",
+      "owner": "other-ai",
+      "status": "open",
+      "title": "密室 Ch17–Ch18 章节页 + 音频 + 插图（主站上线，全书收尾）"
     }
   ],
   "protocol_version": "1.0",
-  "updated_at": "2026-12-09T09:09:30+08:00",
-  "updated_by": "other-ai",
+  "updated_at": "2026-12-09T12:40:08+08:00",
+  "updated_by": "muse",
   "delivered": [
     {
       "id": "HP-B2-INTEGRATE-C03C04-20261209",

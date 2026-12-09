@@ -1,0 +1,2239 @@
+{
+  "meta": {
+    "ch": 16,
+    "en": "The Chamber of Secrets",
+    "zh": "密室",
+    "voice": "en-GB-SoniaNeural"
+  },
+  "blocks": [
+    {
+      "en": "All those times we were in that bathroom, and she was just three toilets away,\" said Ron bitterly at breakfast next day, \"and we could've asked her, and now. . .\"",
+      "zh": [
+        "“当时我们就在那个盥洗室里，",
+        "离她只隔三个抽水马桶，",
+        "都没能够问她。”",
+        "第二天吃早饭的时候，",
+        "罗恩苦恼地说，",
+        "“现在……”"
+      ],
+      "idx": 0
+    },
+    {
+      "en": "It had been hard enough trying to look for spiders. Escaping their teachers long enough to sneak into a girls' bathroom, the girls' bathroom, moreover, right next to the scene of the first attack, was going to be almost impossible.",
+      "zh": [
+        "这些日子，",
+        "寻找蜘蛛就已经够他们受的了。",
+        "要想长时间避开老师，",
+        "溜进女生盥洗室——这个女生盥洗室不在别处，",
+        "偏偏就在第一次攻击事件现场的隔壁——这简直是不可能的事。"
+      ],
+      "idx": 1
+    },
+    {
+      "en": "But something happened in their first lesson, Transfiguration, that drove the Chamber of Secrets out of their minds for the first time in weeks.",
+      "zh": [
+        "然而，",
+        "就在上午第一节的变形课上，",
+        "发生了一件事情，",
+        "使他们几个星期来第一次把密室的事忘到了脑后。"
+      ],
+      "idx": 2
+    },
+    {
+      "en": "Ten minutes into the class, Professor McGonagall told them that their exams would start on the first of June, one week from today.",
+      "zh": [
+        "麦格教授走进教室刚刚十分钟，",
+        "就告诉他们说，",
+        "考试将于六月一日举行，",
+        "离今天只有短短一个星期了。",
+        "“考试？”"
+      ],
+      "idx": 3
+    },
+    {
+      "en": "'Exams?\" howled Seamus Finnigan. \"We're still getting exams?\" There was a loud bang behind Harry as Neville Longbottom's wand slipped, vanishing one of the legs on his desk.",
+      "zh": [
+        "西莫斐尼甘惨叫道，",
+        "“我们还要考试？”",
+        "啷！",
+        "哈利后面传来一声巨响，",
+        "纳威·隆巴顿的魔杖从手里滑落，",
+        "使课桌的一条腿突然消失了。"
+      ],
+      "idx": 4
+    },
+    {
+      "en": "Profess orr McGonagall restored it with a wave of her own wand, and turned, frowning, to Seamus. \"The whole point of keeping the school open at this time is for you to receive your education,\" she said sternly.",
+      "zh": [
+        "麦格教授用她自己的魔杖一挥，",
+        "又把桌腿安了上去，",
+        "然后她转过身来，",
+        "朝西莫皱起了眉头。",
+        "“在目前这种非常状态下，",
+        "仍然没有关闭学校，",
+        "目的就是为了让你们接受教育。”"
+      ],
+      "idx": 5
+    },
+    {
+      "en": "\"The exams will therefore take place as usual, and I trust you are all studying hard.\" Studying hard! It had never occurred to Harry that there would be exams with the castle in this state.",
+      "zh": [
+        "她严厉地说，",
+        "“因此，",
+        "考试仍像平时一样进行，",
+        "我相信你们都会认真复习的。”",
+        "认真复习！",
+        "哈利从来没有想过，",
+        "城堡里已经是这种状况了，",
+        "居然还要考试。"
+      ],
+      "idx": 6
+    },
+    {
+      "en": "There was a great deal of mutinous muttering around the room, which made Professor McGonagall scowl even more darkly. \"Professor Dumbledore's instructions were to keep the school running as normally as possible, she said.",
+      "zh": [
+        "班上的同学们七嘴八舌地议论开了，",
+        "教室里一阵嘁嘁喳喳，",
+        "这使麦格教授的眉头皱得更紧，",
+        "脸色更阴沉了。",
+        "“邓布利多教授的指示，",
+        "是尽可能地维持学校的正常运转。”"
+      ],
+      "idx": 7
+    },
+    {
+      "en": "\"And that, I need hardly point out, means finding out how much you have learned this year. Harry looked down at the pair of white rabbits he was supposed to be turning into slippers.",
+      "zh": [
+        "她说，",
+        "“这就意味着，",
+        "要考察一下你们今年到底学到了多少知识。”",
+        "哈利低头看着那对小白兔，",
+        "他应该把它们变成拖鞋的。"
+      ],
+      "idx": 8
+    },
+    {
+      "en": "What had he learned so far this year? He couldn't seem to think of anything that would be useful in an exam. Ron looked as though he'd just been told he had to go and live in the Forbidden Forest.",
+      "zh": [
+        "他今年到现在为止，",
+        "究竟学到了什么呢？",
+        "他简直想不出他脑子里有哪些知识可以用来应付考试。",
+        "看罗恩的神情，",
+        "就好像有人刚对他说，",
+        "他必须到禁林里去生活一样。"
+      ],
+      "idx": 9
+    },
+    {
+      "en": "\"Can you imagine me taking exams with this?\" he asked Harry, holding up his wand, which had just started whistling loudly.",
+      "zh": [
+        "“你能想象我用这个破玩艺儿考试吗？”",
+        "他举起魔杖问哈利，",
+        "就在刚才，",
+        "那魔杖突然发出刺耳的呼啸声。"
+      ],
+      "idx": 10
+    },
+    {
+      "en": "Three days before their first exam, Professor McGonagall made another announcement at breakfast. \"I have good news,\" she said, and the Great Hall, instead of falling silent, erupted.",
+      "zh": [
+        "离他们第一门考试只有三天了，",
+        "早饭时，",
+        "麦格教授又宣布了一条消息。",
+        "“我有好消息要告诉大家。”",
+        "她说，",
+        "礼堂里不仅没有变得安静，",
+        "反而喧哗了起来。"
+      ],
+      "idx": 11
+    },
+    {
+      "en": "\"Dumbledore's coming back!\" several people yelled joyfully. \"You've caught the Heir of Slytherin!\" squealed a girl at the Ravenclaw table.",
+      "zh": [
+        "“邓布利多要回来了！”",
+        "有几个人高兴地大叫。",
+        "“你抓住了斯莱特林的继承人！",
+        "“”拉文克劳餐桌上的一个女生尖声尖气地喊道。"
+      ],
+      "idx": 12
+    },
+    {
+      "en": "\"Quidditch matches are back on!\" roared Wood excitedly. When the hubbub had subsided, Professor McGonagall said,\" Professor Sprout has informed me that the Mandrakes are ready for cutting at last.",
+      "zh": [
+        "“魁地奇比赛恢复了！”",
+        "伍德兴奋地嚷。",
+        "等这些吵闹声平息下来后，",
+        "麦格教授说：",
+        "“斯普劳特教授告诉我，",
+        "曼德拉草终于可以收割了。"
+      ],
+      "idx": 13
+    },
+    {
+      "en": "Tonight, we will be able to revive those people who have been Petrified. I need hardly remind you all that one of them may well be able to tell us who, or what, attacked them.",
+      "zh": [
+        "今晚，",
+        "我们就能使那几个被石化的人起死回生。",
+        "我无须向你们指出，",
+        "他们中间的某个人大概可能告诉我们，",
+        "当时是谁，",
+        "或什么东西，",
+        "攻击了他们。"
+      ],
+      "idx": 14
+    },
+    {
+      "en": "I am hopeful that this dreadful year will end with our catching the culprit.\" There was an explosion of cheering. Harry looked over at the Slytherin table and wasn't at all surprised to see that Draco Malfoy hadn't joined in. Ron, however, was looking happier than he'd looked in days.",
+      "zh": [
+        "我衷心地希望，",
+        "这可怕的一年将以我们抓住凶手而告终。”",
+        "大家爆发出一片欢呼。",
+        "哈利朝斯莱特林的餐桌望去，",
+        "没有看见德拉科·马尔福的影子，",
+        "对此，",
+        "他丝毫也不感到意外。",
+        "不过，",
+        "罗恩倒是几天来第一次露出了笑容。"
+      ],
+      "idx": 15
+    },
+    {
+      "en": "\"It won't matter that we never asked Myrtle, then!\" he said to Harry.\" Hermione'll probably have all the answers when they wake her up! Mind you, she'll go crazy when she finds out we've got exams in three days' time.",
+      "zh": [
+        "“那么，",
+        "我们去不去问桃金娘就没有什么关系了！”",
+        "他对哈利说，",
+        "“等他们使赫敏苏醒过来后，",
+        "她也许就能回答出所有的问题！",
+        "不过你别忘了，",
+        "如果她发现还有三天就要考试，",
+        "肯定会急疯了的。"
+      ],
+      "idx": 16
+    },
+    {
+      "en": "She hasn't studied. It might be kinder to leave her where she is till they're over.\" Just then, Ginny Weasley came over and sat down next to Ron.",
+      "zh": [
+        "她还没来得及复习啊！",
+        "也许更仁慈的做法是让她保持现状，",
+        "等考试结束了再说。”",
+        "就在这时，",
+        "金妮·韦斯莱走了过来，",
+        "坐在罗恩旁边。"
+      ],
+      "idx": 17
+    },
+    {
+      "en": "She looked tense and nervous, and Harry noticed that her hands were twisting in her lap. \"What's up?\" said Ron, helping himself to more porridge.",
+      "zh": [
+        "她显得非常紧张，",
+        "惶恐不安。",
+        "哈利注意到，",
+        "她的两只手在膝盖上紧紧地扭在一起。",
+        "“怎么啦？”",
+        "罗恩说着，",
+        "又给自己添了些粥。"
+      ],
+      "idx": 18
+    },
+    {
+      "en": "Ginny didn't say anything, but glanced up and down the Gryffindor table with a scared look on her face that reminded Harry of someone, though he couldn't think who.",
+      "zh": [
+        "金妮什么也没说，",
+        "目光在格兰芬多的餐桌上来回扫视，",
+        "脸上那种惊恐的神情使哈利想起了一个人，",
+        "究竟是谁呢，",
+        "他又想不起来。"
+      ],
+      "idx": 19
+    },
+    {
+      "en": "\"Spit it out,\" said Ron, watching her. Harry suddenly realized who Ginny looked like. She was rocking backward and forward slightly in her chair, exactly like Dobby did when he was teetering on the edge of revealing forbidden information.",
+      "zh": [
+        "“有话快说。”",
+        "罗恩望着她说道。",
+        "哈利突然想起金妮的这副神情像谁了。",
+        "看到她在椅子里微微地前后摇晃的样子，",
+        "哈利想起每当多比要向他透露一些不能说的秘密、欲言又止时，",
+        "也是这样晃来晃去的。"
+      ],
+      "idx": 20
+    },
+    {
+      "en": "\"I've got to tell you something,\" Ginny mumbled, carefully not looking at Harry. \"What is it?\" said Harry. Ginny looked as though she couldn't find the right words.",
+      "zh": [
+        "“我有件事情要告诉你们。”",
+        "金妮嘟囔着说，",
+        "小心地避开哈利的目光。",
+        "“什么事？”",
+        "哈利问。",
+        "金妮似乎找不到合适的字眼。"
+      ],
+      "idx": 21
+    },
+    {
+      "en": "\"What?\" said Ron. Ginny opened her mouth, but no sound came out. Harry leaned forward and spoke quietly, so that only Ginny and Ron could hear him.",
+      "zh": [
+        "“怎么啦？”",
+        "罗恩问。",
+        "金妮张了张嘴，",
+        "却没有发出声音。",
+        "哈利凑上前去，",
+        "把声音压得很低，",
+        "只有金妮和罗恩能够听见。"
+      ],
+      "idx": 22
+    },
+    {
+      "en": "\"Is it something about the Chamber of Secrets? Have you seen something? Someone acting oddly?\" Ginny drew a deep breath and, at that precise moment, Percy Weasley appeared, looking tired and wan.",
+      "zh": [
+        "“是关于密室的事吗？",
+        "你看见了什么？",
+        "是不是有人行为反常？”",
+        "金妮深深地吸了口气，",
+        "正要说话，",
+        "恰好就在这时，",
+        "珀西·韦斯莱出现了，",
+        "一副疲惫而憔悴的样子。"
+      ],
+      "idx": 23
+    },
+    {
+      "en": "\"If you've finished eating, I'll take that seat, Ginny. I'm starving, I've only just come off patrol duty.\" Ginny jumped up as though her chair had just been electrified, gave Percy a fleeting, frightened look, and scampered away.",
+      "zh": [
+        "“金妮，",
+        "如果你吃完了，",
+        "就把座位让给我吧。",
+        "我饿坏了，",
+        "刚刚值勤回来。”",
+        "金妮猛地跳起，",
+        "仿佛她的椅子突然通了电似的。",
+        "她匆匆地、惊慌失措地看了珀西一眼，",
+        "逃走了。"
+      ],
+      "idx": 24
+    },
+    {
+      "en": "Percy sat down and grabbed a mug from the center of the table. \"Percy!\" said Ron angrily. \"She was just about to tell us some-' thing important!\"",
+      "zh": [
+        "珀西一屁股坐下，",
+        "从桌子中央抓过一只大杯子。",
+        "“珀西！”",
+        "罗恩恼火地说，",
+        "“她刚要告诉我们一件很重要的事！”"
+      ],
+      "idx": 25
+    },
+    {
+      "en": "Halfway through a gulp of tea, Percy choked. \"What sort of thing?\" he said, coughing. \"I just asked her if she'd seen anything odd, and she started to say",
+      "zh": [
+        "珀西一口茶刚咽到一半，",
+        "呛住了。",
+        "“什么事？”",
+        "他一边咳嗽着，",
+        "一边问道。",
+        "“我刚才问她有没有看见什么异常情况，",
+        "她正要说——”"
+      ],
+      "idx": 26
+    },
+    {
+      "en": "\"Oh - that - that's nothing to do with the Chamber of Secrets,\" said Percy at once. \"How do you know?\" said Ron, his eyebrows raised.",
+      "zh": [
+        "“噢——那件事——那件事和密室无关。”",
+        "珀西立刻说道。",
+        "“你怎么知道？”",
+        "罗恩吃惊地扬起眉毛问。"
+      ],
+      "idx": 27
+    },
+    {
+      "en": "\"Well, er, if you must know, Ginny, er, walked in on me the other day when I was - well, never mind - the point is, she spot",
+      "zh": [
+        "“是这样，",
+        "嗯，",
+        "如果你们一定要知道，",
+        "金妮，",
+        "嗯，",
+        "她那天突然碰见我，",
+        "当时我正在——唉，",
+        "不说也罢——实际上就是，",
+        "她正好看见我在做一件事，",
+        "我，",
+        "呃，",
+        "我叫她不要告诉任何人。"
+      ],
+      "idx": 28
+    },
+    {
+      "en": "ted me doing something and I, um, I asked her not to mention it to anybody. I must say, I did think she'd keep her word. It's nothing, really, I'd just rather -\"",
+      "zh": [
+        "我说，",
+        "我还以为她会说到做到呢。",
+        "其实也没什么，",
+        "我情愿——”"
+      ],
+      "idx": 29
+    },
+    {
+      "en": "Harry had never seen Percy look so uncomfortable. \"What were you doing, Percy?\" said Ron, grinning. \"Go on, tell us, we won't laugh.\"",
+      "zh": [
+        "哈利以前从没看见珀西显得这么尴尬。",
+        "“你当时在做什么呀，",
+        "珀西？”",
+        "罗恩狡猾地笑着，",
+        "问道。"
+      ],
+      "idx": 30
+    },
+    {
+      "en": "Percy didn't smile back. \"Pass me those rolls, Harry, I'm starving.\" Harry knew the whole mystery might be solved tomorrow without their help, but he wasn't about",
+      "zh": [
+        "“别瞒着了，",
+        "快告诉我们吧，",
+        "我们不会笑你的。”",
+        "珀西没有笑。",
+        "“把那些小圆面包递给我，",
+        "哈利，",
+        "我真是饿坏了。”"
+      ],
+      "idx": 31
+    },
+    {
+      "en": "to pass up a chance to speak to Myrtle if it turned up - and to his delight it did, midmorning, when they were being led to History of Magic by Gilderoy Lockhart.",
+      "zh": [
+        "哈利知道，",
+        "即使没有他们的帮助，",
+        "整个秘密到明天也会水落石出的，",
+        "但是如果有机会跟桃金娘谈谈，",
+        "他也不愿意错过——令他高兴的是，",
+        "这个机会很快就来了。",
+        "上午两节课后，",
+        "他们在吉德罗·洛哈特的护送下，",
+        "去上魔法史课。"
+      ],
+      "idx": 32
+    },
+    {
+      "en": "Lockhart, who had so often assured them that all danger had passed, only to be proved wrong right away, was now wholeheartedly convinced that it was hardly worth the trouble to see them safely down the corridors.",
+      "zh": [
+        "洛哈特曾经多次向他们保证危险已经过去，",
+        "但事实很快就证明他错了。",
+        "现在他更加坚决地认为，",
+        "根本用不着护送同学安全通过走廊。"
+      ],
+      "idx": 33
+    },
+    {
+      "en": "His hair wasn't as sleek as usual; it seemed he had been up most of the night, patrolling the fourth floor. \"Mark my words,\" he said, ushering them around a corner.",
+      "zh": [
+        "他的头发不像平常那样光滑了，",
+        "看样子他整夜忙着在五楼巡逻，",
+        "睡不了多少觉。"
+      ],
+      "idx": 34
+    },
+    {
+      "en": "\"The first words out of those poor Petrified people's mouths will be It was Hagrid.' Frankly, I'm astounded Professor McGonagall thinks all these security measures are necessary.\"",
+      "zh": [
+        "“记住我的话吧，",
+        "”他招呼他们拐过一个墙角，",
+        "说道，",
+        "“那些可怜的被石化的人，",
+        "醒过来说的第一句话肯定就是：",
+        "‘海格是凶手。",
+        "’坦率地说，",
+        "我真感到吃惊，",
+        "麦格教授居然认为有必要采取这么多安全措施。”"
+      ],
+      "idx": 35
+    },
+    {
+      "en": "(ti agree, sir,\" said Harry, making Ron drop his books in surprise. \"Thank you, Harry, said Lockhart graciously while they waited for along line of Hufflepuffs to pass.",
+      "zh": [
+        "“我同意，",
+        "先生。”",
+        "哈利说，",
+        "罗恩惊讶得把书掉在了地上。",
+        "“谢谢你，",
+        "哈利。”",
+        "洛哈特态度慈祥地说，",
+        "他们站到一边，",
+        "等待排成长队的赫奇帕奇学生走过去。"
+      ],
+      "idx": 36
+    },
+    {
+      "en": "\"I mean, we teachers have quite enough to be getting on with, without walking students to classes and standing guard all night ......",
+      "zh": [
+        "“我的意思是，",
+        "我们老师要做的事情已经够多的了，",
+        "还要护送学生上课，",
+        "整夜放哨站岗……”"
+      ],
+      "idx": 37
+    },
+    {
+      "en": "\"That's right,\" said Ron, catching on. \"Why don't you leave us here, sir, we've only got one more corridor to go -\" \"You know, Weasley, I think I will,\" said Lockhart.",
+      "zh": [
+        "“说的是啊，",
+        "”罗恩立刻心领神会，",
+        "“你不妨就送到这里吧，",
+        "先生，",
+        "我们只有一个走廊要走了。”",
+        "“好吧，",
+        "韦斯莱，",
+        "就这样吧，",
+        "”洛哈特说，",
+        "“我真应该去准备准备下一节的课了。”",
+        "他说完就匆匆地走了。"
+      ],
+      "idx": 38
+    },
+    {
+      "en": "\"I really should go and prepare my next class -\" And he hurried off. \"Prepare his class,\" Ron sneered after him. \"Gone to curl his hair, more like.\"",
+      "zh": [
+        "“什么准备课，",
+        "”罗恩对着他的背影嘲笑着，",
+        "“去卷他的头发还差不多。”"
+      ],
+      "idx": 39
+    },
+    {
+      "en": "They let the rest of the Gryffindors draw ahead of them, then darted down a side passage and hurried off toward Moaning Myrtle's bathroom. But just as they were congratulating each other on their brilliant scheme",
+      "zh": [
+        "他们让其他的格兰芬多同学走到前面，",
+        "然后他们偷偷蹿进旁边的一条过道，",
+        "急匆匆地向哭泣的桃金娘的盥洗室赶去。",
+        "然而，",
+        "就在他们准备祝贺这个计划天衣无缝时……"
+      ],
+      "idx": 40
+    },
+    {
+      "en": "\"Potter! Weasley! What are you doing?\" It was Professor McGonagall, and her mouth was the thinnest of thinlines. \"We were -we were-\" Ron stammered.",
+      "zh": [
+        "“波特！",
+        "韦斯莱！",
+        "你们在做什么？”",
+        "是麦格教授，",
+        "她的嘴唇抿成了一根细得不能再细的直线。"
+      ],
+      "idx": 41
+    },
+    {
+      "en": "\"We were going to - to go and see -\" \"Hermione,\" said Harry. Ron and Professor McGonagall both looked at him.",
+      "zh": [
+        "“我们——我们想——”罗恩结结巴巴地说，",
+        "“我们想去——去看看——”",
+        "“赫敏。”",
+        "哈利接口说道。",
+        "罗恩和麦格教授都望着他。"
+      ],
+      "idx": 42
+    },
+    {
+      "en": "\"We haven't seen her for ages, Professor,\" Harry went on hurriedly, treading on Ron's foot, \"and we thought we'd sneak into the hospital wing, you know, and tell her the Mandrakes are nearly ready and, er, not to worry -\"",
+      "zh": [
+        "“我们已经好长时间没有看见她了，",
+        "教授，",
+        "”哈利踩了一下罗恩的脚，",
+        "一口气说道，",
+        "“我们刚才想偷偷溜到医院去，",
+        "告诉她曼德拉草快要长成了，",
+        "叫她不要担心。”"
+      ],
+      "idx": 43
+    },
+    {
+      "en": "Professor McGonagall was still staring at him, and for a moment, Harry thought she was going to explode, but when she spoke, it was ina strangely croaky voice.",
+      "zh": [
+        "麦格教授仍然盯着他，",
+        "一时间，",
+        "哈利以为她要大发雷霆。",
+        "结果她说话了，",
+        "声音有些异样的颤抖。"
+      ],
+      "idx": 44
+    },
+    {
+      "en": "\"Of course,\" she said, and Harry, amazed, saw a tear glistening in her beady eye. \"Of course, I realize this has all been hardest on the friends of those who have been ...",
+      "zh": [
+        "“当然，",
+        "”她说道，",
+        "哈利吃惊地发现她犀利的眼睛里居然闪着一点儿泪花，",
+        "“当然，",
+        "我知道，",
+        "对所有那些不幸的受害者的朋友来说，",
+        "这痛苦确实是很难忍受的……"
+      ],
+      "idx": 45
+    },
+    {
+      "en": "I quite understand. Yes, Potter, of course you may visit Miss Granger. I will inform Professor Binns where you've gone. Tell Madam Pomfrey I have given my permission.\"",
+      "zh": [
+        "我非常理解。",
+        "是的，",
+        "波特，",
+        "你们当然可以去看望赫敏。",
+        "我会告诉宾斯教授你们到哪儿去了。",
+        "就对庞弗雷夫人说，",
+        "是我批准你们去的。”"
+      ],
+      "idx": 46
+    },
+    {
+      "en": "Harry and Ron walked away, hardly daring to believe that they'd avoided detention. As they turned the corner, they distinctly heard Professor McGonagall blow her nose.",
+      "zh": [
+        "哈利和罗恩走开了，",
+        "他们简直不敢相信自己侥幸逃避了留校劳动的惩罚。",
+        "转过墙角时，",
+        "他们清晰无误地听见了麦格教授擤鼻子的声音。"
+      ],
+      "idx": 47
+    },
+    {
+      "en": "\"That,\" said Ron fervently, \"was the best story you've ever come up with.\" They had no choice now but to go to the hospital wing and tell Madam Pomfrey that they had Professor McGonagall's permission to visit Hermione.",
+      "zh": [
+        "“太棒了，",
+        "”罗恩激动地说，",
+        "“那可是你编出的最妙的谎话。”",
+        "他们现在没有别的选择，",
+        "只好去医院，",
+        "告诉庞弗雷夫人，",
+        "麦格教授批准他们来看望赫敏。"
+      ],
+      "idx": 48
+    },
+    {
+      "en": "Madam Pomfrey let them in, but reluctantly. \"There's just no point talking to a Petrified. person,\" she said, and they had to admit she had a point when they'd taken their seats next to Hermione.",
+      "zh": [
+        "庞弗雷夫人让他们进去了，",
+        "可是不太情愿。",
+        "“跟一个被石化的人谈话，",
+        "完全是白费工夫。”",
+        "她说。",
+        "当他们在赫敏床边的褥子上落座后，",
+        "不得不承认庞弗雷夫人说得对。"
+      ],
+      "idx": 49
+    },
+    {
+      "en": "It was plain that Hermione didn't have the faintest inkling that she had visitors, and that they might just as well tell her bedside cabinet not to worry for all the good it would do.",
+      "zh": [
+        "显然，",
+        "赫敏一点儿也不知道有人来看她，",
+        "他们还不如跟床头柜说话，",
+        "叫它不要担心，",
+        "一切都会好起来的。"
+      ],
+      "idx": 50
+    },
+    {
+      "en": "\"Wonder if she did see the attacker, though?\" said Ron, looking sadly at Hermione's rigid face. \"Because if he sneaked up on them all, noone'll ever know . .....",
+      "zh": [
+        "“不知道她有没有看见那个进攻者？”",
+        "罗恩悲哀地看着赫敏僵硬的脸，",
+        "说，",
+        "“如果那家伙从背后偷偷接近她们，",
+        "那就谁也不会知道……”"
+      ],
+      "idx": 51
+    },
+    {
+      "en": "But Harry wasn't looking at Hermione's face. He was more interested in her right hand. It lay clenched on top of her blankets, and bending closer, he saw that a piece of paper was scrunched inside her fist.",
+      "zh": [
+        "然而，",
+        "哈利并没有望着赫敏的脸。",
+        "他似乎对她的右手更感兴趣。",
+        "那只紧握的手放在毯子上面，",
+        "哈利凑近一些，",
+        "看见她的拳头里攥着一张纸。"
+      ],
+      "idx": 52
+    },
+    {
+      "en": "Making sure that Madam Pomfrey was nowhere near, he pointed this out to Ron. \"TG and get it out,\" Ron whispered, shifting his chair so that he blocked Harry from Madam Pomfrey's view.",
+      "zh": [
+        "哈利确信庞弗雷夫人不在旁边，",
+        "就把那张纸指给罗恩看。",
+        "“把它取出来。”",
+        "罗恩小声说，",
+        "一边把椅子挪了一下，",
+        "挡住庞弗雷夫人的视线，",
+        "使她看不见哈利。"
+      ],
+      "idx": 53
+    },
+    {
+      "en": "It was no easy task. Hermione's hand was clamped so tightly around the paper that Harry was sure he was going to tear it. While Ron kept watch he tugged and twisted, and at last, after several tense minutes, the paper came free.",
+      "zh": [
+        "哈利费了好大的工夫。",
+        "赫敏把纸头攥得太紧了，",
+        "哈利觉得自己肯定会把它扯破了。",
+        "就这样，",
+        "罗恩在旁边放哨，",
+        "哈利又掰又扭，",
+        "经过几分钟紧张的努力，",
+        "总算把那张纸弄了出来。"
+      ],
+      "idx": 54
+    },
+    {
+      "en": "It was a page torn from a very old library book. Harry smoothed it out eagerly and Ron leaned close to read it, too. Of the many fearsome beasts and monsters that roam our land, there is none more curious or more deadly than the Basilisk, known also as the King of Serpents.",
+      "zh": [
+        "这是从一本很旧的图书馆的藏书上撕下来的一页纸。",
+        "哈利迫不及待地把它展开，",
+        "罗恩也凑上来，",
+        "两人一起读道：",
+        "在我们国家，",
+        "游荡着许多可怕的野兽和怪物，",
+        "其中最离奇、最具有杀伤力的莫过于蛇怪，",
+        "又被称为蛇王。"
+      ],
+      "idx": 55
+    },
+    {
+      "en": "This snake, which may reach gigantic size and live many hundreds of years, is born from a chicken's egg, hatched beneath a toad. Its methods of killing are most wondrous, for aside from its deadly and venomous fangs, the Basilisk has a murderous stare, and all who are fixed with the beam of its eye shall suffer instant death.",
+      "zh": [
+        "这种蛇的个头可以十分巨大，",
+        "能活千百年，",
+        "它是由一只癞蛤蟆从一只鸡蛋里孵出来的。",
+        "它杀人的方式十分惊人，",
+        "除了它致命的毒牙外，",
+        "蛇怪的瞪视也能致人死亡，",
+        "任何人只要被它的目光盯住，",
+        "就会立刻丧命。"
+      ],
+      "idx": 56
+    },
+    {
+      "en": "Spiders flee before the Basilisk, for it is their mortal enemy, and the Basilisk flees only from the crowing of the rooster, which is fatal to it.",
+      "zh": [
+        "蜘蛛看到蛇怪就会逃跑，",
+        "因为蛇怪是蜘蛛的死敌，",
+        "而蛇怪只有听见公鸡的叫声才会仓皇逃命，",
+        "因为公鸡的叫声对它来说也是致命的。"
+      ],
+      "idx": 57
+    },
+    {
+      "en": "And beneath this, a single word had been written, in a hand Harry recognized as Hermione's. Pipes. It was as though somebody had just flicked a light on in his brain.",
+      "zh": [
+        "在这段话的下面，",
+        "还写着两个字，",
+        "哈利一眼就认出是赫敏的字迹。",
+        "那两个字是：",
+        "管子。",
+        "突然，",
+        "就好像有人在哈利的脑海里突然点亮了一盏明灯。"
+      ],
+      "idx": 58
+    },
+    {
+      "en": "\"Ron,\" he breathed. \"This is it. This is the answer. The monster in the Chamber's a basilisk - a giant serpent! That why I've been hearing that voice all over the place, and nobody else has heard it.",
+      "zh": [
+        "“罗恩，",
+        "”他激动得几乎喘不过气来，",
+        "“就是这样。",
+        "答案就在这里。",
+        "密室里的怪物就是蛇怪——是一条巨蛇！",
+        "难怪我走到哪儿都能听见那个声音，",
+        "别人却听不见。"
+      ],
+      "idx": 59
+    },
+    {
+      "en": "It's because I understand Parseltongue . . . .\" Harry looked up at the beds around him. \"The basilisk kills people by looking at them. But no one's died -because no one looked it straight in the eye.",
+      "zh": [
+        "因为我能听得懂蛇佬腔……”",
+        "哈利看着他周围的那几张病床。",
+        "“蛇怪的眼睛看着谁，",
+        "谁就会死。",
+        "可是这里一个人也没有死——因为他们谁也没有直接跟它对视。"
+      ],
+      "idx": 60
+    },
+    {
+      "en": "Colin saw it through his camera. The basilisk burned up all the film inside it, but Colin just got Petrified. Justin . . . Justin must've seen the basilisk through Nearly Headless Nick!",
+      "zh": [
+        "科林是通过照相机看见它的。",
+        "蛇怪把照相机里的胶卷都烧焦了，",
+        "而科林只是被石化了。",
+        "贾斯廷呢……",
+        "贾斯廷一定是透过差点没头的尼克看见蛇怪的！"
+      ],
+      "idx": 61
+    },
+    {
+      "en": "Nick got the full blast of it, but he couldn't die again .. . and Hermione and that Ravenclaw prefect were found with a mirror next to them.",
+      "zh": [
+        "尼克倒是被蛇怪的目光盯住了，",
+        "但是他不可能再死第二回……",
+        "赫敏和那个拉文克劳女生被人发现时，",
+        "旁边还有一面镜子。"
+      ],
+      "idx": 62
+    },
+    {
+      "en": "Hermione had just realized the monster was a basilisk. I bet you anything she warned the first person she met to look around corners with a mirror first!",
+      "zh": [
+        "赫敏刚刚意识到那个怪物是个蛇怪。",
+        "我跟你赌什么都行，",
+        "她提醒她遇到的第一个人，",
+        "要对着镜子先看看拐角！"
+      ],
+      "idx": 63
+    },
+    {
+      "en": "And that girl pulled out her mirror - and -\" Rods jaw had dropped. \"And Mrs. Norris?\" he whispered eagerly. Harry thought hard, picturing the scene on the night of Halloween.",
+      "zh": [
+        "那个姑娘刚掏出镜子——就——”",
+        "罗恩吃惊地张大嘴巴。",
+        "“那么洛丽丝夫人呢？”",
+        "他紧张地小声问。",
+        "哈利苦苦思索，",
+        "回忆万圣节前夜的情景。"
+      ],
+      "idx": 64
+    },
+    {
+      "en": "\"The water. . .\" he said slowly. \"The flood from Moaning Myrtle's bathroom. I bet you Mrs. Norris only saw the reflection . . . .\"",
+      "zh": [
+        "“水……”",
+        "他慢慢地说，",
+        "“从哭泣的桃金娘的盥洗室里漫出来的那摊水。",
+        "我敢说洛丽丝夫人只是看见了水里的倒影……”"
+      ],
+      "idx": 65
+    },
+    {
+      "en": "He scanned the page in his hand eagerly. The more he looked at it, the more it made sense. ': . . The crowing of the rooster . . . is fatal to it\"! he read aloud.",
+      "zh": [
+        "他又迫切地看了看手里的那页纸，",
+        "越看，",
+        "越觉得心里透亮起来。",
+        "“公鸡的叫声对它来说也是致命的！”",
+        "他大声念道，",
+        "“海格的公鸡都被杀死了！"
+      ],
+      "idx": 66
+    },
+    {
+      "en": "\"Hagrid's roosters were killed! The Heir of Slytherin didn't want one anywhere near the castle once the Chamber was opened! Spiders flee before it.!",
+      "zh": [
+        "一旦密室被打开，",
+        "斯莱特林的继承人决不希望城堡附近有公鸡存在！",
+        "蜘蛛看到它就会逃跑！",
+        "啊，",
+        "每一条都能对得上号！”"
+      ],
+      "idx": 67
+    },
+    {
+      "en": "It all fits!\" \"But how's the basilisk been getting around the place?\" said Ron. \"A giant snake . . . Someone would've seen. . .\"",
+      "zh": [
+        "“可是蛇怪怎么可能到处爬来爬去呢？”",
+        "罗恩说，",
+        "“一条丑陋的大蛇……",
+        "肯定会有人看见它的……”"
+      ],
+      "idx": 68
+    },
+    {
+      "en": "Harry, however, pointed at the word Hermione had scribbled at the foot of the page. \"Pipes,\" he said. \"Pipes . . . Ron, it's been using the plumbing.",
+      "zh": [
+        "哈利却指着赫敏在那张纸下面草草写就的那两个字。",
+        "“管子，",
+        "”他说，",
+        "“管子……",
+        "罗恩，",
+        "它一直在管道里活动。"
+      ],
+      "idx": 69
+    },
+    {
+      "en": "I've been hearing that voice inside the walls . . . .\" Ron suddenly grabbed Harry's arm.\" The entrance to the Chamber of Secrets!\" he said hoarsely.\"",
+      "zh": [
+        "我总是听见那个声音在墙的里面……”",
+        "罗恩一把抓住哈利的手臂。",
+        "“密室的入口！”",
+        "他声音嘶哑地说，",
+        "“说不定就在一间盥洗室里呢？"
+      ],
+      "idx": 70
+    },
+    {
+      "en": "What if it's a bathroom? What if it's in -\"'= Moaning Myrtle's bathroom, \"said Harry. They sat there, excitement coursing through them, hardly able to believe it.\"",
+      "zh": [
+        "说不定就在——”",
+        "“——哭泣的桃金娘的盥洗室。”",
+        "哈利说。",
+        "他们坐在那里，",
+        "激动得难以自制，",
+        "简直不敢相信这一切。"
+      ],
+      "idx": 71
+    },
+    {
+      "en": "This means,\" said Harry, \"I can't be the only Parselmouth in the school. The Heir of Slytherin's one, too. That's how he's been controlling the basilisk.\"\" What're we going to do?\" said Ron, whose eyes were flashing.\"",
+      "zh": [
+        "“这就意味着，",
+        "”哈利说，",
+        "“在这个学校里，",
+        "懂得蛇佬腔的不止我一个人。",
+        "斯莱特林的继承人也懂。",
+        "所以他们才能一直控制蛇怪。”",
+        "“我们怎么办呢？”",
+        "罗恩问，",
+        "他的眼睛闪闪发亮，",
+        "“是不是直接去找麦格教授？”"
+      ],
+      "idx": 72
+    },
+    {
+      "en": "Should we go straight to McGonagall?\"\" Let's go to the staff room,\" said Harry, jumping up. \"She'll be there in ten minutes. It's nearly break.\"",
+      "zh": [
+        "“我们到教工休息室去，",
+        "”哈利说着，",
+        "一跃而起，",
+        "“她十分钟后就会到那里去的，",
+        "很快就要下课了。”",
+        "他们跑下楼去。"
+      ],
+      "idx": 73
+    },
+    {
+      "en": "They ran downstairs. Not wanting to be discovered hanging around in another corridor, they went straight into the deserted staff room. It was a large, paneled room full of dark, wooden chairs.",
+      "zh": [
+        "他们不希望麦格教授又发现他们在另一条走廊里乱逛，",
+        "就直接走进了空无一人的教工休息室。",
+        "这是一间四周镶着木板的大屋子，",
+        "里面摆满了黑木椅子。"
+      ],
+      "idx": 74
+    },
+    {
+      "en": "Harry and Ron paced around it, too excited to sit down. But the bell to signal break never came. Instead, echoing through the corridors came Professor McGonagall's voice, magically magnified.'",
+      "zh": [
+        "哈利和罗恩在里面踱来踱去，",
+        "激动得坐不下来。",
+        "可是，",
+        "下课的铃声一直没有响起。",
+        "相反，",
+        "走廊里回响着麦格教授的声音，",
+        "被魔法放大了许多倍。"
+      ],
+      "idx": 75
+    },
+    {
+      "en": "All students to return to their House dormitories at once. All teachers return to the staff room. Immediately, please. \"",
+      "zh": [
+        "“所有同学立即回到各自学院的宿舍。",
+        "所有老师回到教工休息室。",
+        "请立即行动。”"
+      ],
+      "idx": 76
+    },
+    {
+      "en": "Harry wheeled around to stare at Ron.\" Not another attack? Not now?\"\" What'll we do?\" said Ron, aghast. \"Go back to the dormitory?\"\" No,\" said Harry, glancing around.",
+      "zh": [
+        "哈利猛地转过身来，",
+        "瞪着罗恩。",
+        "“难道又出事了？",
+        "在这个时候？”",
+        "“我们怎么办？”",
+        "罗恩惊骇地问，",
+        "“回宿舍去？”",
+        "“不行。”"
+      ],
+      "idx": 77
+    },
+    {
+      "en": "There was an ugly sort of wardrobe to his left, full of the teachers' cloaks. \"In here. Let's hear what it's all about. Then we can tell them what we've found out.\"",
+      "zh": [
+        "哈利说着，",
+        "目光在四下里搜寻。",
+        "他左边有一个很难看的衣柜，",
+        "里面堆满了老师上课穿的袍子。",
+        "“躲在这里面。",
+        "我们听听是怎么回事，",
+        "然后再把我们的发现告诉他们。”"
+      ],
+      "idx": 78
+    },
+    {
+      "en": "They hid themselves inside it, listening to the rumbling of hundreds of people moving overhead, and the staff room door banging open. From between the musty folds of the cloaks, they watched the teachers filtering into the room.",
+      "zh": [
+        "他们躲进了衣柜，",
+        "听着好几百人在楼上走动的脚步声，",
+        "接着，",
+        "教工休息室的门被重重地推开了。",
+        "他们透过散发着霉味的一层层袍服，",
+        "看着一个个走进房间的老师，",
+        "有的一脸迷惑，",
+        "有的吓得魂不守舍。"
+      ],
+      "idx": 79
+    },
+    {
+      "en": "Some of them were looking puzzled, others downright scared. Then Professor McGonagall arrived. \"It has happened,\" she told the silent staff room.",
+      "zh": [
+        "随后，",
+        "麦格教授赶到了。"
+      ],
+      "idx": 80
+    },
+    {
+      "en": "\"A student has been taken by the monster. Right into the Chamber itself.\" Professor Flitwick let out a squeal. Professor Sprout clapped her hands over her mouth.",
+      "zh": [
+        "“又出事了，",
+        "”她对着房间里沉默不语的老师们说，",
+        "“一个学生被怪兽掳走了。",
+        "直接带进了密室。”",
+        "弗立维教授发出一声尖叫。",
+        "斯普劳特教授猛地用双手捂住嘴巴。"
+      ],
+      "idx": 81
+    },
+    {
+      "en": "Snape gripped the back of a chair very hard and said, \"How can you be sure?\" \"The Heir of Slytherin,\" said Professor McGonagall, who was very white, \"left another message.",
+      "zh": [
+        "斯内普紧紧地抓住一把椅子的椅背，",
+        "问道：",
+        "“你怎么能肯定？”",
+        "“斯莱特林的继承人，",
+        "”脸色十分苍白的麦格教授说，",
+        "“又留下了一行字。"
+      ],
+      "idx": 82
+    },
+    {
+      "en": "Right underneath the first one. 'Her skeleton will lie in the Chamber forever. \"' Professor Flitwick burst into tears. \"Who is it?\" said Madam Hooch, who had sunk, weak-kneed, into a chair.",
+      "zh": [
+        "就在上次那段文字的下面，",
+        "写着：",
+        "她的尸骨将永远留在密室。”",
+        "弗立维教授忍不住哭了出来。",
+        "“是谁？”",
+        "霍琦夫人双膝一软，",
+        "瘫坐在一把椅子里。",
+        "“是哪个学生？”"
+      ],
+      "idx": 83
+    },
+    {
+      "en": "\"Which student?\" \"Ginny Weasley,\" said Professor McGonagall. Harry felt Ron slide silently down onto the wardrobe floor beside him.",
+      "zh": [
+        "“金妮·韦斯莱。”",
+        "麦格教授说。",
+        "哈利感到罗恩在他身边无声地跌倒在衣柜的地板上。"
+      ],
+      "idx": 84
+    },
+    {
+      "en": "\"We shall have to send all the students home tomorrow,\" said Professor McGonagall. \"This is the end of Hogwarts. Dumbledore always said. . .\"",
+      "zh": [
+        "“我们必须明天就把所有的学生都打发回家，",
+        "”麦格教授说，",
+        "“霍格沃茨到此为止了。",
+        "邓布利多以前常说……”"
+      ],
+      "idx": 85
+    },
+    {
+      "en": "The staffroom door banged open again. For one wild moment, Harry was sure it would be Dumbledore. But it was Lockhart, and he was beaming.",
+      "zh": [
+        "教工休息室的门又一次被重重撞开了。",
+        "哈利一时突发奇想，",
+        "以为肯定是邓布利多回来了。",
+        "结果却是洛哈特，",
+        "脸上居然还笑嘻嘻的。"
+      ],
+      "idx": 86
+    },
+    {
+      "en": "\"So sorry - dozed off - what have I missed?\" He didn't seem to notice that the other teachers were looking at him with something remarkably like hatred.",
+      "zh": [
+        "“对不起——打了个盹儿——我错过了什么？”",
+        "他似乎没有注意到，",
+        "其他老师都以一种可以说是仇恨的目光盯着他。"
+      ],
+      "idx": 87
+    },
+    {
+      "en": "Snape stepped forward. \"Just the man,\" he said. \"The very man. A girl has been snatched by the monster, Lockhart. Taken into the Chamber of Secrets itself.",
+      "zh": [
+        "斯内普向前跨了一步。",
+        "“解决问题的人来了，",
+        "”他说，",
+        "“就是这个人。",
+        "洛哈特，",
+        "一个姑娘被怪兽抓走了，",
+        "被带进了密室。"
+      ],
+      "idx": 88
+    },
+    {
+      "en": "Your moment has come at last.\" Lockhart blanched. \"That's right, Gilderoy,\" chipped in Professor Sprout. \"Weren't you saying just last night that you've known all along where the entrance to the Chamber of Secrets is?\"",
+      "zh": [
+        "你展示辉煌的时候终于到了。”",
+        "洛哈特的脸色刷地变白了。",
+        "“是啊，",
+        "吉德罗，",
+        "”斯普劳特教授插进来说，",
+        "“你昨天晚上不是说，",
+        "你完全清楚密室的入口在哪里吗？”"
+      ],
+      "idx": 89
+    },
+    {
+      "en": "\"I - well, I -\"sputtered Lockhart. \"Yes, didn't you tell me you were sure you knew what was inside it?\" piped up Professor Flitwick.",
+      "zh": [
+        "“我——这个，",
+        "这个，",
+        "我——”洛哈特结结巴巴地说。",
+        "“你不是告诉我说，",
+        "你有把握知道那里面的怪兽是什么吗？”",
+        "弗立维教授也插话说。"
+      ],
+      "idx": 90
+    },
+    {
+      "en": "\"D-did I? I don't recall -\" \"I certainly remember you saying you were sorry you hadn't had a crack at the monster before Hagrid was arrested,\" said Snape.",
+      "zh": [
+        "“我——我说过吗？",
+        "我不记得……”",
+        "“我当然记得你说的话，",
+        "你说你没能在海格被抓走前与怪兽较量一番，",
+        "很是遗憾。”",
+        "斯内普说，",
+        "“你不是还说，",
+        "整个事情都被搞得一团糟，",
+        "应该从一开始就放手让你去处理的吗？”"
+      ],
+      "idx": 91
+    },
+    {
+      "en": "\"Didn't you say that the whole affair had been bungled, and that you should have been given a free rein from the first?\"",
+      "zh": [
+        "洛哈特目瞪口呆地望着那些板着脸的同事。",
+        "“我……",
+        "我真的从来没有……",
+        "你们大概是误会了……”"
+      ],
+      "idx": 92
+    },
+    {
+      "en": "Lockhart stared around at his stony-faced colleagues. \"I - I really never - you may have misunderstood -\" \"We'll leave it to you, then, Gilderoy,\" said Professor McGonagall.\"",
+      "zh": [
+        "“那么，",
+        "吉德罗，",
+        "我们就让你去处理吧，",
+        "”麦格教授说，",
+        "“今晚正是你大显身手的绝好机会。",
+        "我们保证不让任何人来妨碍你。"
+      ],
+      "idx": 93
+    },
+    {
+      "en": "Tonight will be an excellent time to do it. We'll make sure everyone's out of your way. You'll be able to tackle the monster all by yourself.",
+      "zh": [
+        "你可以独自一个人去对付那个怪兽。",
+        "现在终于放手让你去干了。”"
+      ],
+      "idx": 94
+    },
+    {
+      "en": "A free rein at last.\" Lockhart gazed desperately around him, but nobody came to the rescue. He didn't look remotely handsome anymore. His lip was trembling, and in the absence of his usually toothy grin, he looked weak-chinned and feeble.",
+      "zh": [
+        "洛哈特绝望地左右张望，",
+        "但是没有一个人出来替他解围。",
+        "他现在的样子一点也不英俊潇洒了。",
+        "他的嘴唇哆嗦着，",
+        "脸上没有了往常那种露出晶亮牙齿的微笑，",
+        "显得下巴瘪瘪的，",
+        "一副枯瘦憔悴的模样。"
+      ],
+      "idx": 95
+    },
+    {
+      "en": "\"V very well,\" he said. \"I'll - I'll be in my office, getting getting ready.\" And he left the room. \"Right,\" said Professor McGonagall, whose nostrils were flared,",
+      "zh": [
+        "“那——那好吧，",
+        "”他说道，",
+        "“我——我到我的办公室去，",
+        "做好——做好准备。”",
+        "说完他就离开了房间。"
+      ],
+      "idx": 96
+    },
+    {
+      "en": "\"that's got him out from under our feet. The Heads of Houses should go and inform their students what has happened. Tell them the Hogwarts Express will take them home first thing tomorrow.",
+      "zh": [
+        "“行了，",
+        "”麦格教授说，",
+        "她的鼻孔扇动着，",
+        "喷着粗气，",
+        "“总算摆脱了他的妨碍。",
+        "现在，",
+        "各学院的院长去通知学生发生了什么事情。",
+        "告诉他们，",
+        "霍格沃茨特快列车明天一早就送他们回家。"
+      ],
+      "idx": 97
+    },
+    {
+      "en": "Will therest of you please make sure no students have been left outside their dormitories.\" The teachers rose and left, one by one.",
+      "zh": [
+        "其他老师要确保不让一个学生留在宿舍外面。”",
+        "老师们站起身，",
+        "一个接一个地离开了。"
+      ],
+      "idx": 98
+    },
+    {
+      "en": "It was probably the worst day of Harry's entire life. He, Ron, Fred, and George sat together in a corner of the Gryffindor common room, unable to say anything to each other.",
+      "zh": [
+        "这大概是哈利一生中最难熬的一天。",
+        "他、罗恩、弗雷德和乔治坐在格兰芬多公共休息室的一个角落里，",
+        "谁也说不出一句话。"
+      ],
+      "idx": 99
+    },
+    {
+      "en": "Percy wasn't there. He had gone to send an owl to Mr. and Mrs. Weasley, then shut himself up in his dormitory. No afternoon ever lasted as long as that one, nor had Gryffindor Tower ever been so crowded, yet so quiet.",
+      "zh": [
+        "珀西不在，",
+        "他派了一只猫头鹰给韦斯莱夫人送信，",
+        "然后就把自己关在了宿舍里。",
+        "从来没有哪一个下午过得像今天这样缓慢，",
+        "格兰芬多楼也从来没有像现在这样显得拥挤而又寂静。"
+      ],
+      "idx": 100
+    },
+    {
+      "en": "Near sunset, Fred and George went up to bed, unable to sit there any longer. \"She knew something, Harry,\" said Ron, speaking for the first time since they had entered the wardrobe in the staff room.",
+      "zh": [
+        "太阳快要落山的时候，",
+        "弗雷德和乔治再也坐不住了，",
+        "就回宿舍睡觉去了。"
+      ],
+      "idx": 101
+    },
+    {
+      "en": "\"That's why she was taken. It wasn't some stupid thing about Percy at all., She'd found out something about the Chamber of Secrets. That must be why she was -\" Ron rubbed his eyes frantically.",
+      "zh": [
+        "“她准是知道点什么，",
+        "哈利。”",
+        "罗恩说，",
+        "这是他们躲进教工休息室的衣柜之后他第一次说话，",
+        "“所以她被抓走了。",
+        "根本就与珀西做的傻事毫无关系。",
+        "她肯定是发现了跟密室有关的情况。"
+      ],
+      "idx": 102
+    },
+    {
+      "en": "\"I mean, she was a pure-blood. There can't be any other reason.\" Harry could see the sun sinking, blood-red, below the skyline. This was the worst he had ever felt.",
+      "zh": [
+        "肯定是这样，",
+        "所以她才会——”罗恩拼命地揉了揉眼睛，",
+        "“我的意思是，",
+        "她是个纯血种，",
+        "本来轮不到她的。",
+        "不可能有别的原因。”",
+        "哈利可以看见太阳红得像血一样，",
+        "渐渐沉落到地平线以下。",
+        "他心里从来没有像现在这样难过。"
+      ],
+      "idx": 103
+    },
+    {
+      "en": "If only there was something they could do. Anything. \"Harry\" said Ron. \"D'you think there's any chance at all she's not - you know =\"",
+      "zh": [
+        "哪怕他们能够做点什么也好啊，",
+        "不管是什么。",
+        "“哈利，",
+        "”罗恩说，",
+        "“你说，",
+        "她是不是可能还没有——你知道——”"
+      ],
+      "idx": 104
+    },
+    {
+      "en": "Harry didn't know what to say. He couldn't see how Ginny could still be alive. \"D'you know what?\" said Ron. \"I think we should go and see",
+      "zh": [
+        "哈利不知道该说什么，",
+        "他想不出金妮怎么可能还活着。",
+        "“你说呢？”"
+      ],
+      "idx": 105
+    },
+    {
+      "en": "Lockhart. Tell him what we know. He's going to try and get into the Chamber. We can tell him where we think it is, and tell him it's a basilisk in there.\"",
+      "zh": [
+        "罗恩说，",
+        "“我认为我们应该去找找洛哈特。",
+        "把我们知道的情况告诉他。",
+        "他不是准备进入密室吗！",
+        "我们可以对他说我们认为密室在哪里，",
+        "并告诉他密室里的是一条蛇怪。”"
+      ],
+      "idx": 106
+    },
+    {
+      "en": "Because Harry couldn't think of anything else to do, and because he wanted to be doing something, he agreed. The Gryffindors around them were so miserable, and felt so sorry for the Weasleys, that nobody tried to stop them as they got up, crossed the room, and left through the portrait hole.",
+      "zh": [
+        "哈利想不出别的办法，",
+        "而他又希望做点什么，",
+        "便同意了罗恩的提议。",
+        "他们周围的格兰芬多学生们心情都很悲哀，",
+        "而且都为韦斯莱兄弟感到难过，",
+        "所以当哈利和罗恩起身穿过房间、钻出肖像洞口时，",
+        "没有人试图阻拦他们。"
+      ],
+      "idx": 107
+    },
+    {
+      "en": "Darkness was falling as they walked down to Lockhart's office. There seemed to be a lot of activity going on inside it. They could hear scraping, thumps, and hurried footsteps.",
+      "zh": [
+        "他们下楼走向洛哈特的办公室时，",
+        "夜幕已经降临了。",
+        "办公室里面好像动静很大。",
+        "他们可以听见摩擦声、撞击声，",
+        "以及匆匆忙忙的脚步声。"
+      ],
+      "idx": 108
+    },
+    {
+      "en": "Harry knocked and there was a sudden silence from inside. Then the door opened the tiniest crack and they saw one of Lockhart's eyes peering through it.",
+      "zh": [
+        "哈利敲了敲门，",
+        "里面突然安静了下来。",
+        "接着，",
+        "门打开了很细很细的一条缝，",
+        "他们看见洛哈特的一只眼睛正朝外面窥视。"
+      ],
+      "idx": 109
+    },
+    {
+      "en": "\"Oh - Mr. Potter - Mr. Weasley -\" he said, opening the door a bit wider. \"I'm rather busy at the moment - if you would be quick -\"",
+      "zh": [
+        "“哦……",
+        "波特先生……",
+        "韦斯莱先生……”",
+        "他说道，",
+        "把门稍稍开大了一点儿。",
+        "“我现在正忙着呢。",
+        "希望你们有话快……”"
+      ],
+      "idx": 110
+    },
+    {
+      "en": "\"Professor, we've got some information for you,\" said Harry. \"We think it'll help you.\" \"Er - well - it's not terribly -\" The side of Lockhart's face that they could see looked very uncomfortable.",
+      "zh": [
+        "“教授，",
+        "我们有一些情况要告诉你，",
+        "”哈利说道，",
+        "“我们认为会对你有些帮助。”",
+        "“唔——是这样——其实并不怎么——”他们看出洛哈特的这半边脸显得十分紧张。"
+      ],
+      "idx": 111
+    },
+    {
+      "en": "\"I mean - well all right -\" He opened the door and they entered. His office had been almost completely stripped. Two large trunks stood open on the floor.",
+      "zh": [
+        "“我的意思是——唉——好吧。”",
+        "他打开门，",
+        "让他们进去。",
+        "他的办公室差不多完全搬空了。",
+        "两只大皮箱敞开着放在地板上。"
+      ],
+      "idx": 112
+    },
+    {
+      "en": "Robes, jade-green, lilac, midnight blue, had been hastily folded into one of them; books were jumbled untidily into the other. The photographs that had covered the walls were now crammed into boxes on the desk.",
+      "zh": [
+        "各种颜色的衣服，",
+        "翠绿色的、淡紫色的、深蓝色的，",
+        "被胡乱地叠放在其中一只皮箱里。",
+        "各种图书乱七八糟地堆在另一只皮箱里。",
+        "原来挂在墙上的那些照片都塞进了桌上的纸箱里。"
+      ],
+      "idx": 113
+    },
+    {
+      "en": "\"Are you going somewhere?\" said Harry. \"Er, well, yes,\" said Lockhart, ripping a life-size poster of himself from the back of the door as he spoke and starting to roll it up.",
+      "zh": [
+        "“你要到什么地方去吗？”",
+        "哈利问道。",
+        "“唔，",
+        "是啊，",
+        "是啊，",
+        "”洛哈特一边说着，",
+        "一边从门背后扯下一张真人大小的他本人的招贴画，",
+        "把它卷了起来，",
+        "“接到一个紧急通知……",
+        "躲不开……",
+        "不得不去……”"
+      ],
+      "idx": 114
+    },
+    {
+      "en": "\"Urgent call -unavoidable - got to go -\" \"What about my sister?\" said Ron jerkily. \"Well, as to that - most unfortunate -\" said Lockhart, avoiding their eyes as he wrenched open a drawer and started emptying the contents into a bag.",
+      "zh": [
+        "“那么我妹妹怎么办呢？”",
+        "罗恩冲动地问。",
+        "“啊，",
+        "至于那件事情——真是太不幸了。”",
+        "洛哈特说，",
+        "避开他们俩的目光，",
+        "用力拉开一只抽屉，",
+        "把里面的东西装进一只大包，",
+        "“没有谁比我更感到遗憾的了——”"
+      ],
+      "idx": 115
+    },
+    {
+      "en": "\"No one regrets more than I -\" \"You're the Defense Against the Dark Arts teacher!\" said Harry.\" You can't go now! Not with all the Dark stuff going on here!\"",
+      "zh": [
+        "“你是黑魔法防御术课的老师啊！”",
+        "哈利说，",
+        "“你现在不能走！",
+        "现在有这么多邪恶的东西在这里作祟！”"
+      ],
+      "idx": 116
+    },
+    {
+      "en": "\"Well - I must say - when I took the job -\" Lockhart muttered, now piling socks on top of his robes. \"nothing in the job description - didn't expect -\"",
+      "zh": [
+        "“这个，",
+        "这个，",
+        "怎么说呢……",
+        "当初我接受这份职务时……”",
+        "洛哈特含糊不清地嘟囔着，",
+        "一边把袜子堆在箱子里的衣服上面，",
+        "“工作条例里并没有包括……",
+        "我没想到……”"
+      ],
+      "idx": 117
+    },
+    {
+      "en": "\"You mean you're running away?\" said Harry disbelievingly. \"After all that stuff you did in your books -\" \"Books can be misleading,\" said Lockhart delicately.",
+      "zh": [
+        "“你是说你要逃跑？”",
+        "哈利不敢相信地说，",
+        "“可是你写了那么多了不起的书啊？”",
+        "“书是可以骗人的。”",
+        "洛哈特狡猾地说。"
+      ],
+      "idx": 118
+    },
+    {
+      "en": "\"You wrote them!\" Harry shouted. \"My dear boy,\" said Lockhart, straightening up and frowning at Harry.\" Do use your common sense. My books wouldn't have sold half as well if people didn't think I'd done all those things.",
+      "zh": [
+        "“是你写的！”",
+        "哈利喊道。",
+        "“我亲爱的孩子，",
+        "”洛哈特直起身，",
+        "皱起眉头看着哈利，",
+        "“用你的常识思考一下吧。",
+        "如果不让人们以为那些事情都是我做的，",
+        "书的销路可就差远啦。"
+      ],
+      "idx": 119
+    },
+    {
+      "en": "No one wants to read about some ugly old Armenian warlock, even if he did save a village from werewolves. He'd look dreadful on the front cover.",
+      "zh": [
+        "读者不会愿意去读一个丑陋的美国老巫师的事迹，",
+        "尽管他使一个村子里的人摆脱了狼人的祸害。",
+        "把他的照片放在封面上，",
+        "那还不难看死啦，",
+        "他穿衣服一点品位也没有。"
+      ],
+      "idx": 120
+    },
+    {
+      "en": "No dress sense at all. And the witch who banished the Bandon Banshee had a harelip. I mean, come on -\" \"So you've just been taking credit for what a load of other people have done?\" said Harry incredulously.",
+      "zh": [
+        "还有那个驱逐万伦女鬼的巫婆，",
+        "她是一个豁嘴！",
+        "我的意思是，",
+        "你想想看……”",
+        "“所以你就把别人做的事情全部记在你自己的账上？”",
+        "哈利难以置信地问。"
+      ],
+      "idx": 121
+    },
+    {
+      "en": "\"Harry, Harry,\" said Lockhart, shaking his head impatiently, \"it's not nearly as simple as that. There was work involved. I had",
+      "zh": [
+        "“哈利呀，",
+        "哈利，",
+        "”洛哈特不耐烦地摇着头，",
+        "说道，",
+        "“可不像你说的那样简单。",
+        "我的工作也不少呢。"
+      ],
+      "idx": 122
+    },
+    {
+      "en": "to track these people down. Ask them exactly how they managed to do what they did. Then I had to put a Memory Charm on them so they wouldn't remember doing it.",
+      "zh": [
+        "我要跟踪查找这些人，",
+        "问他们究竟是怎么能做到那些事的。",
+        "然后我还要给他们施一个遗忘魔咒，",
+        "这样他们就会把这件事忘得一干二净。"
+      ],
+      "idx": 123
+    },
+    {
+      "en": "If there's one thing I pride myself on, it's my Memory Charms. No, it's been a lot of work, Harry. It's not all book signings and publicity photos, you know.",
+      "zh": [
+        "如果说我有什么值得骄傲的，",
+        "那就是我的遗忘魔咒。",
+        "你知道了吧，",
+        "哈利，",
+        "我也要付出很多很多辛苦呢。",
+        "知道吗，",
+        "不仅仅是签名售书和拍名人照片。"
+      ],
+      "idx": 124
+    },
+    {
+      "en": "You want fame, you have to be prepared for a long hard slog.\" He banged the lids of his trunks shut and locked them. \"Let's see,\" he said. \"I think that's everything.",
+      "zh": [
+        "你想出名，",
+        "就必须准备长时间地艰苦努力。”",
+        "他乒乒乓乓给皮箱盖上盖子，",
+        "上了锁。",
+        "“让我想想，",
+        "”他说，",
+        "“东西都收拾齐了。",
+        "噢，",
+        "对了，",
+        "还忘了一件事情。”"
+      ],
+      "idx": 125
+    },
+    {
+      "en": "Yes. Only one thing left.\" He pulled out his wand and turned to them. \"Awfully sorry, boys, but I'll have to put a Memory Charm on you now. Can't have you blabbing my secrets all over the place.",
+      "zh": [
+        "他抽出魔杖，",
+        "转向哈利和罗恩。",
+        "“由衷地抱歉，",
+        "孩子们，",
+        "我不得不给你们施一个遗忘魔咒。",
+        "不能让你们把我的秘密到处张扬。",
+        "不然的话，",
+        "我的书就别想卖出去了……”"
+      ],
+      "idx": 126
+    },
+    {
+      "en": "I'd never sell another book -\" Harry reached his wand just in time. Lockhart had barely raised his, when Harry bellowed, \"Expelliarmus!\"",
+      "zh": [
+        "哈利及时地拔出自己的魔杖。",
+        "洛哈特刚把魔杖举起，",
+        "哈利就大吼一声：",
+        "“除你武器！”"
+      ],
+      "idx": 127
+    },
+    {
+      "en": "Lockhart was blasted backward, falling over his trunk; his wand flew high into the air; Ron caught it, and flung it out of the open window.",
+      "zh": [
+        "洛哈特被击得倒退几步，",
+        "摔倒在他的皮箱上。",
+        "他的魔杖高高地飞到空中，",
+        "被罗恩接住，",
+        "扔到敞开的窗户外面去了。"
+      ],
+      "idx": 128
+    },
+    {
+      "en": "\"Shouldn't have let Professor Snape teach us that one,\" said Harry furiously, kicking Lockhart's trunk aside. Lockhart was looking up at him, feeble once more.",
+      "zh": [
+        "“你不应该让斯内普教授教我们那个咒语的。”",
+        "哈利气愤地说，",
+        "一脚把洛哈特的箱子踢到一边。"
+      ],
+      "idx": 129
+    },
+    {
+      "en": "Harry was still pointing his wand at him. \"What d'you want me to do?\" said Lockhart weakly. \"I don't know where the Chamber of Secrets is. There's nothing I can do.\"",
+      "zh": [
+        "洛哈特抬头看着他，",
+        "那模样显得更枯瘦憔悴了。",
+        "哈利仍然用魔杖指着他。",
+        "“你们想要我做什么？”",
+        "洛哈特虚弱地说，",
+        "“我可不知道密室在哪里。",
+        "我什么也没法干。”"
+      ],
+      "idx": 130
+    },
+    {
+      "en": "\"You're in luck,\" said Harry, forcing Lockhart to his feet at wand point.\" We think we know where it is. And what's inside it. Let's go.\"",
+      "zh": [
+        "“算你运气好，",
+        "”哈利说，",
+        "他用魔杖指着洛哈特，",
+        "强迫他站起身来，",
+        "“我们碰巧知道密室在哪里，",
+        "还知道密室里关着什么。"
+      ],
+      "idx": 131
+    },
+    {
+      "en": "They marched Lockhart out of his office and down the nearest stairs, along the dark corridor where the messages shone on the wall, to the door of Moaning Myrtle's bathroom.",
+      "zh": [
+        "走吧。”",
+        "他们押着洛哈特走出他的办公室，",
+        "沿着最近的一道楼梯下去，",
+        "走过墙上闪着那些文字的昏暗走廊，",
+        "来到哭泣的桃金娘的盥洗室门口。"
+      ],
+      "idx": 132
+    },
+    {
+      "en": "They sent Lockhart in first. Harry was pleased to see that he was shaking. Moaning Myrtle was sitting on the tank of the end toilet.",
+      "zh": [
+        "他们派洛哈特走在最前面。",
+        "哈利开心地看见他浑身发抖。",
+        "哭泣的桃金娘正坐在最里面的一个抽水马桶的水箱上。"
+      ],
+      "idx": 133
+    },
+    {
+      "en": "\"Oh, it's you,\" she said when she saw Harry. \"What do you want this time?\" \"To ask you how you died,\" said Harry. Myrtle's whole aspect changed at once.",
+      "zh": [
+        "“噢，",
+        "是你，",
+        "”她看见哈利，",
+        "说道，",
+        "“这次你想要什么？”",
+        "“想问问你是怎么死的。”",
+        "哈利说。",
+        "桃金娘的整个神态一下子就变了。"
+      ],
+      "idx": 134
+    },
+    {
+      "en": "She looked as though she had never been asked such a flattering question. \"Ooooh, it was dreadful,\" she said with relish. \"It happened right in here.",
+      "zh": [
+        "看样子，",
+        "从来没有人问过她这样一个让她感到荣幸的问题。",
+        "“哎哟哟，",
+        "太可怕了，",
+        "”她津津有味地说，",
+        "“事情就在这里发生的。"
+      ],
+      "idx": 135
+    },
+    {
+      "en": "I died in this very stall. I remember it so well. I'd hidden because Olive Hornby was teasing me about my glasses. The door was locked, and I was crying, and then I heard somebody come in. They said something funny.",
+      "zh": [
+        "我就死在这间厕所里。",
+        "我记得非常清楚。",
+        "当时，",
+        "奥利夫洪贝嘲笑我戴着眼镜像四眼狗，",
+        "我就躲到这里来了。",
+        "我把门锁上，",
+        "在里面哭，",
+        "突然听到有人进来了。",
+        "他们说的话很滑稽。",
+        "我想一定是另外一种语言吧。"
+      ],
+      "idx": 136
+    },
+    {
+      "en": "A different language, I think it must have been. Anyway, what really got me was that it was a boy speaking. So I unlocked the door, to tell him to go and use his own toilet, and then -\"Myrtle swelled importantly, her face shining.",
+      "zh": [
+        "不过最让我感到恼火的是，",
+        "我听见一个男孩的声音在说话。",
+        "于是我就把门打开，",
+        "呵斥他走开，",
+        "到自己的男生厕所去，",
+        "然后——”桃金娘自以为很了不起地挺起胸膛，",
+        "脸上容光焕发，",
+        "“我就死了。”"
+      ],
+      "idx": 137
+    },
+    {
+      "en": "\"I died.\" \"How?\" said Harry. \"No idea,\" said Myrtle in hushed tones. \"I just remember seeing a pair of great, big, yellow eyes. My whole body sort of seized up, and then I was floating away . . . .\"",
+      "zh": [
+        "“怎么死的？”",
+        "哈利问。",
+        "“不知道，",
+        "”桃金娘神秘地压低声音说，",
+        "“我只记得看见一对大得吓人的黄眼睛。",
+        "我的整个身体好像都被抓了起来，",
+        "然后我就飘走了……”"
+      ],
+      "idx": 138
+    },
+    {
+      "en": "She looked dreamily at Harry. \"And then I came back again. I was determined to haunt Olive Hornby, you see. Oh, she was sorry she'd ever laughed at my glasses.\"",
+      "zh": [
+        "她神情恍惚地看着哈利。",
+        "“后来我又回来了。",
+        "你知道，",
+        "我一心要找奥利夫洪贝算账。",
+        "哦，",
+        "她非常后悔当初嘲笑我戴眼镜。”"
+      ],
+      "idx": 139
+    },
+    {
+      "en": "\"Where exactly did you see the eyes?\" said Harry. \"Somewhere there,\" said Myrtle, pointing vaguely toward the sink in front of her toilet.",
+      "zh": [
+        "“你到底是在哪儿看见那双眼睛的？”",
+        "哈利问。",
+        "“差不多就在那儿吧。”",
+        "桃金娘说，",
+        "很模糊地指了指她前面的水池。"
+      ],
+      "idx": 140
+    },
+    {
+      "en": "Harry and Ron hurried over to it. Lockhart was standing well back, a look of utter terror on his face. It looked like an ordinary sink. They examined every inch of it, inside and out, including the pipes below.",
+      "zh": [
+        "哈利和罗恩赶紧走过去。",
+        "洛哈特慌忙退到一边，",
+        "脸上露出万分惊恐的表情。",
+        "那个水池看上去很平常。",
+        "他们把它里里外外、上上下下检查了一番，",
+        "连下面的水管子也没有放过。"
+      ],
+      "idx": 141
+    },
+    {
+      "en": "And then Harry saw it: Scratched on the side of one of the copper taps was a tiny snake. \"That tap's never worked,\" said Myrtle brightly as he tried to turn it.",
+      "zh": [
+        "接着，",
+        "哈利看见了——在一个铜龙头的侧面，",
+        "刻着一条小小的蛇。",
+        "“这个龙头从来都不出水。”",
+        "桃金娘看到哈利想把龙头拧开，",
+        "高兴地说。"
+      ],
+      "idx": 142
+    },
+    {
+      "en": "\"Harry,\" said Ron. \"Say something. Something in Parseltongue.\" \"But -\" Harry thought hard. The only times he'd ever managed to speak Parseltongue were when he'd been faced with a real snake.",
+      "zh": [
+        "“哈利，",
+        "”罗恩说，",
+        "“你说几句话。",
+        "用蛇佬腔说几句话。”",
+        "“可是——”哈利拼命地想。",
+        "以前，",
+        "他总是在面对一条真蛇时才能说出蛇佬腔。"
+      ],
+      "idx": 143
+    },
+    {
+      "en": "He stared hard at the tiny engraving, trying to imagine it was real. \"Open up,\" he said. He looked at Ron, who shook his head.",
+      "zh": [
+        "他死死地盯着那条刻出来的小蛇，",
+        "试着把它想象成一条真蛇。",
+        "“打开。”",
+        "他说。",
+        "他抬头看着罗恩，",
+        "罗恩摇了摇头。"
+      ],
+      "idx": 144
+    },
+    {
+      "en": "\"English,\" he said. Harry looked back at the snake, willing himself to believe it was alive. If he moved his head, the candlelight made it look as though it were moving.",
+      "zh": [
+        "“不行，",
+        "你说的是人话。”",
+        "他说。",
+        "哈利又转过头去望着那条蛇，",
+        "强迫自己相信它是活的。",
+        "哈利想，",
+        "如果他把头晃动几下，",
+        "那么摇曳的烛光就会使那条蛇看上去仿佛在动似的。"
+      ],
+      "idx": 145
+    },
+    {
+      "en": "\"Open up,\" he said. Except that the words weren't what he heard; a strange hissing had escaped him, and at once the tap glowed with a brilliant white light and began to spin.",
+      "zh": [
+        "“打开。”",
+        "他说。",
+        "然而，",
+        "听到的不是这句话，",
+        "从他嘴里发出的是一种奇怪的嘶嘶声。",
+        "顿时，",
+        "龙头发出一道耀眼的白光，",
+        "开始飞快地旋转。"
+      ],
+      "idx": 146
+    },
+    {
+      "en": "Next second, the sink began to move; the sink, in fact, sank, right out of sight, leaving a large pipe exposed, a pipe wide enough for a man to slide into.",
+      "zh": [
+        "接着，",
+        "水池也动了起来。",
+        "他们眼看着水池慢慢地从视线中消失了，",
+        "露出一根十分粗大的水管，",
+        "可以容一个人钻进去。"
+      ],
+      "idx": 147
+    },
+    {
+      "en": "Harry heard Ron gasp and looked up again. He had made up his mind what he was going to do. \"I'm going down there,\" he said.",
+      "zh": [
+        "哈利听见罗恩倒抽了一口冷气。",
+        "他抬起头来，",
+        "心里已经拿定了主意要怎么做了。",
+        "“我要下去。”",
+        "他说。"
+      ],
+      "idx": 148
+    },
+    {
+      "en": "He couldn't not go, not now they had found the entrance to the Chamber, not if there was even the faintest, slimmest, wildest chance that Ginny might be alive.",
+      "zh": [
+        "他不能不去，",
+        "既然他们已经找到了密室的入口，",
+        "既然还有很细小、很微弱、很渺茫的一线希望——金妮也许还活着。"
+      ],
+      "idx": 149
+    },
+    {
+      "en": "\"Me too,\" said Ron. There was a pause. \"Well, you hardly seem to need me,\" said Lockhart, with a shadow of his old smile. \"I'll just -\"",
+      "zh": [
+        "“我也去。”",
+        "罗恩说。",
+        "片刻的沉默。",
+        "“好吧，",
+        "看来你们不需要我了，",
+        "”洛哈特说，",
+        "脸上又露出了一丝丝他惯有的那种笑容，",
+        "“我就——”"
+      ],
+      "idx": 150
+    },
+    {
+      "en": "He put his hand on the door knob, but Ron and Harry both pointed their wands at him. \"You can go first,\" Ron snarled. White-faced and wand less, Lockhart approached the opening.",
+      "zh": [
+        "他伸手抓住门把手，",
+        "可是罗恩和哈利都用魔杖指住了他。",
+        "“你可以第一个下去。”",
+        "罗恩吼道。",
+        "失去了魔杖的洛哈特脸色煞白，",
+        "慢慢地走近洞口。"
+      ],
+      "idx": 151
+    },
+    {
+      "en": "\"Boys,\" he said, his voice feeble. \"Boys, what good will it do?\" Harry jabbed him in the back with his wand. Lockhart slid his legs into the pipe.",
+      "zh": [
+        "“孩子们，",
+        "”他说，",
+        "声音可怜兮兮的，",
+        "“孩子们，",
+        "这有什么用呢？”",
+        "哈利用魔杖捅了捅他的后背，",
+        "洛哈特把双腿伸进管子。"
+      ],
+      "idx": 152
+    },
+    {
+      "en": "\"I really don't think -\" he started to say, but Ron gave him a push, and he slid out of sight. Harry followed quickly. He lowered himself slowly into the pipe, then let go.",
+      "zh": [
+        "“我真的认为这样不——”他还想往下说，",
+        "可是罗恩推了他一把，",
+        "他就一下子滑了下去，",
+        "看不见了。",
+        "哈利紧跟着也慢慢钻进管子，",
+        "然后一松手，",
+        "让自己滑落下去。"
+      ],
+      "idx": 153
+    },
+    {
+      "en": "It was like rushing down an endless, slimy, dark slide. He could see more pipes branching off in all directions, but none as large as theirs, which twisted and turned, sloping steeply downward, and he knew that he was falling deeper below the school than even the dungeons.",
+      "zh": [
+        "那感觉就像飞快地冲下一个黑暗的、黏糊糊的、没完没了的滑道。",
+        "他可以看见还有许多管子向四面八方岔开，",
+        "但都没有这根管子这么粗。",
+        "他们的这根管子曲曲折折，",
+        "七绕八绕，",
+        "坡度很陡地一路向下。",
+        "哈利知道他已经滑落到学校地面下很深很深的地方，",
+        "甚至比那些地下教室还要深。"
+      ],
+      "idx": 154
+    },
+    {
+      "en": "Behind him he could hear Ron, thudding slightly at the curves. And then, just as he had begun to worry about what would happen when he hit the ground, the pipe leveled out, and he shot out of the end with a wet thud, landing on the damp floor of a dark stone tunnel large enough to stand in. Lockhart was getting to his",
+      "zh": [
+        "他可以听见罗恩跟在他后面，",
+        "在拐弯处发出轻微的碰撞声。",
+        "接着，",
+        "就在他开始为接下来的事情感到担心时，",
+        "他突然落到了地上。",
+        "水管变成了水平的，",
+        "他从管口冒了出来，",
+        "噗的一声跌在潮湿的地上。",
+        "这是一条黑暗的石头隧道，",
+        "大得可以容人站在里面。",
+        "在离他很近的地方，",
+        "洛哈特正从地上爬起来，"
+      ],
+      "idx": 155
+    },
+    {
+      "en": "feet a little ways away, covered in slime and white as a ghost. Harry stood aside as Ron came whizzing out of the pipe, too.",
+      "zh": [
+        "浑身黏泥，",
+        "脸色苍白得像一个幽灵。",
+        "哈利站到一边，",
+        "罗恩也呼地从管子里冒了出来。"
+      ],
+      "idx": 156
+    },
+    {
+      "en": "\"We must be miles under the school,\" said Harry, his voice echoing in the black tunnel. \"Under the lake, probably,\" said Ron, squinting around at the dark, slimy walls.",
+      "zh": [
+        "“我们肯定到了学校下面好几英里深的地方。”",
+        "哈利说，",
+        "他的声音在漆黑的隧道里回响。",
+        "“大概到了湖底下。”",
+        "罗恩说。",
+        "他眯起眼睛，",
+        "打量着周围黑魃魃、黏糊糊的墙壁。"
+      ],
+      "idx": 157
+    },
+    {
+      "en": "All three of them turned to stare into the darkness ahead. \"Lumos!\" Harry muttered to his wand and it lit again. \"C'mon,\" he said to Ron and Lockhart, and off they went, their footsteps slapping loudly on the wet floor.",
+      "zh": [
+        "然后，",
+        "他们三个人都转眼盯着黑暗的前方。",
+        "“荧光闪烁！”",
+        "哈利朝他的魔杖低声说了一句，",
+        "魔杖便又发出了亮光。",
+        "“走吧。”",
+        "他对罗恩和洛哈特说。",
+        "三个人的脚啦嗒啪嗒地踩在潮湿的地面上，",
+        "发出很响的声音。"
+      ],
+      "idx": 158
+    },
+    {
+      "en": "The tunnel was so dark that they could only see a little distance ahead. Their shadows on the wet walls looked monstrous in the wand light.",
+      "zh": [
+        "隧道里太黑了，",
+        "他们只能看见面前的一小块地方。",
+        "魔杖的光把他们的影子映在湿乎乎的墙壁上，",
+        "看上去像妖怪一样。"
+      ],
+      "idx": 159
+    },
+    {
+      "en": "\"Remember,\" Harry said quietly as they walked cautiously forward,\" any sign of movement, close your eyes right away . .....",
+      "zh": [
+        "“记住，",
+        "”当他们小心地往前走着时，",
+        "哈利低声说道，",
+        "“只要一有动静，",
+        "就赶紧闭上眼睛……”"
+      ],
+      "idx": 160
+    },
+    {
+      "en": "But the tunnel was quiet as the grave, and the first unexpected sound they heard was a loud crunch as Ron stepped on what turned out to bea rat's skull.",
+      "zh": [
+        "可是隧道里像坟墓一样寂然无声，",
+        "他们只听见一个出乎意料的声音，",
+        "咔啪，",
+        "结果发现是罗恩踩到了一个老鼠头骨。"
+      ],
+      "idx": 161
+    },
+    {
+      "en": "Harry lowered his wand to look at the floor and saw that it was littered with small animal bones. Trying very hard not to imagine what Ginny might look like if they found her, Harry led the way forward, around a dark bend in the tunnel.",
+      "zh": [
+        "哈利把魔杖放低，",
+        "查看地面，",
+        "发现到处都有一些小动物的骨头。",
+        "哈利拼命克制住自己，",
+        "不去想象金妮被他们找到时会是什么样子。",
+        "他领头向前面走，",
+        "转过隧道里一个黑暗的弯道。"
+      ],
+      "idx": 162
+    },
+    {
+      "en": "\"Harry - there's something up there -\" said Ron hoarsely, grabbing Harry's shoulder. They froze, watching. Harry could just see the outline of something huge and curved, lying right across the tunnel.",
+      "zh": [
+        "“哈利，",
+        "那儿有个什么东西……”",
+        "罗恩一把抓住哈利的肩膀，",
+        "声音嘶哑地说道。",
+        "三个人顿时呆立不动，",
+        "注视着。",
+        "哈利看见一个盘绕着的庞然大物的轮廓，",
+        "躺在隧道的另一边，",
+        "一动不动。"
+      ],
+      "idx": 163
+    },
+    {
+      "en": "It wasn't moving. \"Maybe it's asleep,\" he breathed, glancing back at the other two. Lockhart's hands were pressed over his eyes. Harry turned back to look at the thing, his heart beating so fast it hurt.",
+      "zh": [
+        "“也许它睡着了。”",
+        "他喘着气说，",
+        "回头望了望另外两个人。",
+        "洛哈特用手紧紧按住自己的眼睛。",
+        "哈利又转过头去看着那庞然大物，",
+        "他的心跳得飞快，",
+        "感到胸膛里隐隐作痛。"
+      ],
+      "idx": 164
+    },
+    {
+      "en": "Very slowly, his eyes as narrow as he could make them and still see, Harry edged forward, his wand held high. The light slid over a gigantic snake skin, of a vivid, poisonous green, lying curled and empty across the tunnel floor.",
+      "zh": [
+        "哈利尽可能地把眼睛眯得很小很小，",
+        "同时又能看见东西。",
+        "他侧着身子慢慢向前移动，",
+        "手里高高地举着魔杖。",
+        "光线照射在一副巨大的蛇皮上，",
+        "绿盈盈的，",
+        "十分鲜艳，",
+        "一看就是一条毒蛇的皮，",
+        "盘绕着躺在隧道的地面上，",
+        "里面是空的。"
+      ],
+      "idx": 165
+    },
+    {
+      "en": "The creature that had shed it must have been twenty feet long at least. \"Blimey,\" said Ron weakly. There was a sudden movement behind them. Gilderoy Lockhart's knees had given way.",
+      "zh": [
+        "显然，",
+        "那个刚褪下这层皮的动物至少有二十英尺长。",
+        "“天哪。”",
+        "罗恩无力地叹了一声。",
+        "他们身后突然传来一个动静。",
+        "是吉德罗·洛哈特膝盖一软，",
+        "瘫倒了。"
+      ],
+      "idx": 166
+    },
+    {
+      "en": "\"Get up,\" said Ron sharply, pointing his wand at Lockhart. Lockhart got to his feet - then he dived at Ron, knocking him to the ground.",
+      "zh": [
+        "“起来。”",
+        "罗恩严厉地说，",
+        "用魔杖指着洛哈特。",
+        "洛哈特站了起来——他扑向罗恩，",
+        "把他撞翻在地。"
+      ],
+      "idx": 167
+    },
+    {
+      "en": "Harry jumped forward, but too late - Lockhart was straightening up, panting, Ron's wand in his hand and a gleaming smile back on his face.",
+      "zh": [
+        "哈利冲上前去，",
+        "可是已经来不及了。",
+        "洛哈特气喘吁吁地站起身来，",
+        "手里拿着罗恩的魔杖，",
+        "脸上又挂着他那特有的笑容，",
+        "露出了晶亮的牙齿。"
+      ],
+      "idx": 168
+    },
+    {
+      "en": "\"The adventure ends here, boys!\" he said. \"I shall take a bit of this skin back up to the school, tell them I was too late to save the girl, and that you two tragically lost your minds at the sight of her mangled body - say good-bye to your memories!\"",
+      "zh": [
+        "“孩子们，",
+        "你们的冒险到此结束了！”",
+        "他说，",
+        "“我要把这张皮带到学校去，",
+        "对他们说，",
+        "我来晚了，",
+        "没能救得了那个姑娘，",
+        "而你们一看见她血肉模糊的尸体，",
+        "就令人痛心地丧失了理智。",
+        "“向你们的记忆告别吧！”"
+      ],
+      "idx": 169
+    },
+    {
+      "en": "He raised Ron's Spellotaped wand high over his head and yelled,\" Obliviate!\" The wand exploded with the force of a small bomb. Harry flung his arms over his head and ran, slipping over the coils of snake skin, out of the way of great chunks of tunnel ceiling that were thundering to the floor.",
+      "zh": [
+        "他把罗恩那根失灵的魔杖高高举过头顶，",
+        "大喊一声：",
+        "“一忘皆空！”",
+        "嘭！",
+        "魔杖突然爆炸了，",
+        "其威力不亚于一枚小炸弹。",
+        "哈利用胳膊护住脑袋，",
+        "撒腿就跑，",
+        "被盘绕着的蛇皮绊倒，",
+        "躲过了从隧道天花板崩落到地面上的大块碎石。"
+      ],
+      "idx": 170
+    },
+    {
+      "en": "Next moment, he was standing alone, gazing at a solid wall of broken rock. \"Ron!\" he shouted. \"Are you okay? Ron!\" \"I'm here!\" came Ron's muffled voice from behind the rockfall.",
+      "zh": [
+        "然后，",
+        "他站起来，",
+        "独自面对着一堵厚厚的碎石墙。",
+        "“罗恩！”",
+        "他喊道，",
+        "“你没事吧？",
+        "罗恩！”",
+        "“我在这里！”",
+        "碎石墙后面传来罗恩发闷的声音。"
+      ],
+      "idx": 171
+    },
+    {
+      "en": "\"I'm okay - this git's not, though - he got blasted by the wand =' There was a dull thud and a loud \"ow!\" It sounded as though Ron had just kicked Lockhart in the shins.",
+      "zh": [
+        "“我没事。",
+        "不过这个笨蛋可倒了霉——他被魔杖击中了。”",
+        "随着一记沉闷的撞击声，",
+        "有人大声惨叫：",
+        "“唉哟。”",
+        "从声音听，",
+        "似乎罗恩踢中了洛哈特的小腿肚子。"
+      ],
+      "idx": 172
+    },
+    {
+      "en": "\"What now?\" Ron's voice said, sounding desperate. \"We can't get through - it'll take ages ...... Harry looked up at the tunnel ceiling. Huge cracks had appeared in it.",
+      "zh": [
+        "“现在怎么办呢？”",
+        "罗恩说，",
+        "声音显得很绝望，",
+        "“我们过不去了。",
+        "要花好长时间才能……”",
+        "哈利抬头望望隧道的天花板，",
+        "那里出现了几道巨大的裂口。"
+      ],
+      "idx": 173
+    },
+    {
+      "en": "He had never tried to break apart anything as large as these rocks by magic, and now didn't seem a good moment to try - what if the whole tunnel caved in?",
+      "zh": [
+        "他从来没有试过用魔法分开像这些岩石这么大的东西，",
+        "而现在进行尝试似乎不太合适——万一整个隧道都塌下来呢？"
+      ],
+      "idx": 174
+    },
+    {
+      "en": "There was another thud and another \"ow!\" from behind the rocks. They were wasting time. Ginny had already been in the Chamber of Secrets for hours ....",
+      "zh": [
+        "岩石那边又传来一声撞击和一声“唉哟”。",
+        "他们在浪费时间。",
+        "金妮已经在密室里待了好几个小时了。"
+      ],
+      "idx": 175
+    },
+    {
+      "en": "Harry knew there was only one thing to do. \"Wait there,\" he called to Ron. \"Wait with Lockhart. I'll go on.... If I'm not back in an hour. . .",
+      "zh": [
+        "哈利知道，",
+        "眼下只有一个办法。",
+        "“在这儿等着，",
+        "”他大声对罗恩说，",
+        "“和洛哈特一起等着。",
+        "我继续往前走。",
+        "如果我一小时之内没有回来……”"
+      ],
+      "idx": 176
+    },
+    {
+      "en": "There was a very pregnant pause, \"I'll try and shift some of this rock,\" said Ron, who seemed to be trying to keep his voice steady. \"So you can - can get back through.",
+      "zh": [
+        "接着是片刻意味深长的停顿。",
+        "“我来看看能不能把这块石头搬走，",
+        "”罗恩说，",
+        "似乎竭力使语调保持平稳，",
+        "“这样你就能——就能钻回来了。"
+      ],
+      "idx": 177
+    },
+    {
+      "en": "And, Harry -\" \"See you in a bit,\" said Harry, trying to inject some confidence into his shaking voice. And he set off alone past the giant snake skin.",
+      "zh": [
+        "还有，",
+        "哈利——”",
+        "“待会儿见。”",
+        "哈利说，",
+        "他努力给自己颤抖的声音里注入一些自信。",
+        "然后，",
+        "他独自走过了那张巨大的蛇皮。"
+      ],
+      "idx": 178
+    },
+    {
+      "en": "Soon the distant noise of Ron straining to shift the rocks was gone. The tunnel turned and turned again. Every nerve in Harry's body was tingling unpleasantly.",
+      "zh": [
+        "很快，",
+        "罗恩吭哧吭哧搬石头的声音听不见了。",
+        "隧道转了一个弯又一个弯。",
+        "哈利的每一根神经都在很不舒服地颤抖着。"
+      ],
+      "idx": 179
+    },
+    {
+      "en": "He wanted the tunnel to end, yet dreaded what he'd find when it did. And then, at last, as he crept around yet another bend, he saw a solid wall ahead on which two entwined serpents were carved, their eyes set with great, glinting emeralds.",
+      "zh": [
+        "他希望快点走到隧道的尽头，",
+        "同时又害怕隧道真的到了尽头。",
+        "最后，",
+        "他小心地转过又一个弯道，",
+        "终于发现前面立着一堵结结实实的墙，",
+        "上面刻着两条互相缠绕的蛇，",
+        "它们的眼睛里镶着大大的、闪闪发亮的绿宝石。"
+      ],
+      "idx": 180
+    },
+    {
+      "en": "Harry approached, his throat very dry. There was no need to pretend these stone snakes were real; their eyes looked strangely alive.",
+      "zh": [
+        "哈利一步步地走近，",
+        "感到喉咙发干。",
+        "现在不需要把这两条石头蛇假想成真的了，",
+        "它们的眼睛看上去跟活的一模一样。"
+      ],
+      "idx": 181
+    },
+    {
+      "en": "He could guess what he had to do. He cleared his throat, and the emerald eyes seemed to flicker. \"Open, \"said Harry, in a low, faint hiss.",
+      "zh": [
+        "哈利猜到他必须怎么做了。",
+        "他清了清喉咙，",
+        "那绿宝石的眼睛似乎在闪烁。",
+        "“打开。”",
+        "哈利用低沉的、暗哑的嘶嘶声说。"
+      ],
+      "idx": 182
+    },
+    {
+      "en": "The serpents parted as the wall cracked open, the halves slid smoothly out of sight, and Harry, shaking from head to foot, walked inside.",
+      "zh": [
+        "两条蛇分开了，",
+        "石墙从中间裂开，",
+        "慢慢滑到两边消失了。",
+        "哈利浑身颤抖着，",
+        "走了进去。"
+      ],
+      "idx": 183
+    }
+  ]
+}
