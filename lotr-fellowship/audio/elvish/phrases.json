@@ -1,0 +1,392 @@
+[
+  {
+    "id": "phrase-01",
+    "chapter": 3,
+    "chapter_en": "THREE IS COMPANY",
+    "chapter_zh": "三人为伴",
+    "block": 125,
+    "language": "Sindarin",
+    "phrase": "O Elbereth! Gilthoniel!",
+    "meaning_en": "An invocation of Elbereth (Gilthoniel, Star-kindler). In Gildor's song the same words are rendered: 'Clear are thy eyes and bright thy breath!'",
+    "meaning_zh": "呼唤星辰之后埃尔贝瑞丝（吉尔松涅尔）之名。吉尔多歌中同一句的译文：“啊，吉尔松涅尔！埃尔贝瑞丝！您的双眸清澈，气息辉煌！”",
+    "also_at": [
+      "ch3 idx121 (word order reversed: 'Gilthoniel! O Elbereth!')",
+      "ch11 idx169",
+      "ch21 idx54 ('Elbereth Gilthoniel!')"
+    ],
+    "notes": "First occurrence in this exact word order is ch3 idx125; idx121 prints the same words reversed.",
+    "audio": "phrase-01.mp3",
+    "duration_secs": 2.96,
+    "source": {
+      "chapter": 3,
+      "block": 125
+    }
+  },
+  {
+    "id": "phrase-02",
+    "chapter": 3,
+    "chapter_en": "THREE IS COMPANY",
+    "chapter_zh": "三人为伴",
+    "block": 139,
+    "language": "Quenya",
+    "phrase": "Elen síla lúmenn’ omentielvo",
+    "meaning_en": "A star shines on the hour of our meeting. (Translation given in the text itself.)",
+    "meaning_zh": "一颗星照耀着我们相遇的时刻。（本书正文自带英译，中文译文同。）",
+    "also_at": [],
+    "notes": "Frodo adds it 'in the High-elven speech'. The apostrophe after lúmenn is ’ (U+2019) in both the reading data and the EPUB.",
+    "audio": "phrase-02.mp3",
+    "duration_secs": 2.88,
+    "source": {
+      "chapter": 3,
+      "block": 139
+    }
+  },
+  {
+    "id": "phrase-03",
+    "chapter": 12,
+    "chapter_en": "FLIGHT TO THE FORD",
+    "chapter_zh": "逃亡渡口",
+    "block": 110,
+    "language": "Sindarin",
+    "phrase": "Ai na vedui Dúnadan!",
+    "meaning_en": "Not translated in the text (Chinese reproduces the Elvish only). Context: Glorfindel's cry of greeting on meeting Strider. Dúnadan is glossed in the book (ch13) as 'Man of the West, Númenórean'.",
+    "meaning_zh": "译文未译出（中文只照录精灵语）。上下文：格洛芬德尔在路上见到大步佬时的欢呼。Dúnadan 一词本书在第13章释为 Man of the West，即“西方人类，努门诺尔人”。",
+    "also_at": [],
+    "notes": "Spoken by Glorfindel; same block as phrase-04.",
+    "audio": "phrase-03.mp3",
+    "duration_secs": 2.88,
+    "source": {
+      "chapter": 12,
+      "block": 110
+    }
+  },
+  {
+    "id": "phrase-04",
+    "chapter": 12,
+    "chapter_en": "FLIGHT TO THE FORD",
+    "chapter_zh": "逃亡渡口",
+    "block": 110,
+    "language": "Sindarin",
+    "phrase": "Mae govannen!",
+    "meaning_en": "Not translated in the text (Chinese reproduces the Elvish only). Context: Glorfindel's Elvish greeting to Strider on meeting.",
+    "meaning_zh": "译文未译出（中文只照录精灵语）。上下文：格洛芬德尔见到大步佬时说的精灵语问候。",
+    "also_at": [],
+    "notes": "Same block as phrase-03.",
+    "audio": "phrase-04.mp3",
+    "duration_secs": 1.6,
+    "source": {
+      "chapter": 12,
+      "block": 110
+    }
+  },
+  {
+    "id": "phrase-05",
+    "chapter": 12,
+    "chapter_en": "FLIGHT TO THE FORD",
+    "chapter_zh": "逃亡渡口",
+    "block": 110,
+    "language": "Sindarin",
+    "phrase": "dúnadan",
+    "meaning_en": "Man of the West, Númenórean. (Gloss given in the book, ch13: 'dúnadan: Man of the West, Númenórean.')",
+    "meaning_zh": "西方人类，也就是努门诺尔人。（本书第13章原文释义：dúnadan: Man of the West, Númenórean。）",
+    "also_at": [
+      "ch13 idx133 (where the gloss is given)"
+    ],
+    "notes": "Single word card. First mentioned inside phrase-03; glossed at ch13 idx133.",
+    "audio": "phrase-05.mp3",
+    "duration_secs": 1.12,
+    "source": {
+      "chapter": 12,
+      "block": 110
+    }
+  },
+  {
+    "id": "phrase-06",
+    "chapter": 13,
+    "chapter_en": "MANY MEETINGS",
+    "chapter_zh": "际会众人",
+    "block": 190,
+    "language": "Sindarin",
+    "phrase": "A Elbereth Gilthoniel,\nsilivren penna míriel\no menel aglar elenath!",
+    "meaning_en": "First stanza of the hymn to Elbereth sung in the Hall of Fire. Bilbo: 'It is a song to Elbereth.' The Chinese text reproduces the Elvish without a line-by-line translation.",
+    "meaning_zh": "火焰厅中献给埃尔贝瑞丝的赞歌首节。比尔博说：“这是献给埃尔贝瑞丝的歌。”中文译文未逐句翻译，只照录精灵语。",
+    "also_at": [],
+    "notes": "Stanza 1 of 2; stanza 2 is phrase-07.",
+    "audio": "phrase-06.mp3",
+    "duration_secs": 6.28,
+    "source": {
+      "chapter": 13,
+      "block": 190
+    }
+  },
+  {
+    "id": "phrase-07",
+    "chapter": 13,
+    "chapter_en": "MANY MEETINGS",
+    "chapter_zh": "际会众人",
+    "block": 191,
+    "language": "Sindarin",
+    "phrase": "Na-chaered palan-díriel\no galadhremmin ennorath,\nFanuilos, le linnathon\nnef aear, sí nef aearon!",
+    "meaning_en": "Second stanza of the hymn to Elbereth sung in the Hall of Fire. The Chinese text reproduces the Elvish without a line-by-line translation.",
+    "meaning_zh": "火焰厅中献给埃尔贝瑞丝的赞歌第二节。中文译文未逐句翻译，只照录精灵语。",
+    "also_at": [],
+    "notes": "Stanza 2 of 2; stanza 1 is phrase-06.",
+    "audio": "phrase-07.mp3",
+    "duration_secs": 7.64,
+    "source": {
+      "chapter": 13,
+      "block": 191
+    }
+  },
+  {
+    "id": "phrase-08",
+    "chapter": 15,
+    "chapter_en": "THE RING GOES SOUTH",
+    "chapter_zh": "魔戒南去",
+    "block": 173,
+    "language": "Sindarin",
+    "phrase": "Naur an edraith ammen!",
+    "meaning_en": "Gandalf's word of command to kindle fire on Caradhras. Not translated in the text (Chinese: 'he spoke a word of command' and reproduces the Elvish).",
+    "meaning_zh": "甘道夫在红角峰上点火的指令。译文未译其意，只说“下了一句指令”，其余照录精灵语。",
+    "also_at": [
+      "ch16 idx46 (repeated against the wolves, capitalised)"
+    ],
+    "notes": "First printed lowercase inline ('naur an edraith ammen!') in ch15; the capitalised quoted form is from ch16 idx46.",
+    "audio": "phrase-08.mp3",
+    "duration_secs": 2.56,
+    "source": {
+      "chapter": 15,
+      "block": 173
+    }
+  },
+  {
+    "id": "phrase-09",
+    "chapter": 16,
+    "chapter_en": "A JOURNEY IN THE DARK",
+    "chapter_zh": "黑暗中的旅程",
+    "block": 46,
+    "language": "Sindarin",
+    "phrase": "Naur dan i ngaurhoth!",
+    "meaning_en": "Gandalf's cry against the wolves, paired with phrase-08. Not translated in the text (Chinese reproduces the Elvish only).",
+    "meaning_zh": "甘道夫对狼群的喝令，与上一句连用。译文未译出，只照录精灵语。",
+    "also_at": [],
+    "notes": "Second half of the command in ch16 idx46.",
+    "audio": "phrase-09.mp3",
+    "duration_secs": 2.92,
+    "source": {
+      "chapter": 16,
+      "block": 46
+    }
+  },
+  {
+    "id": "phrase-10",
+    "chapter": 16,
+    "chapter_en": "A JOURNEY IN THE DARK",
+    "chapter_zh": "黑暗中的旅程",
+    "block": 111,
+    "language": "Sindarin",
+    "phrase": "Annon edhellen, edro hi ammen!",
+    "meaning_en": "A spell Gandalf tries on the Doors of Durin. Not translated in the text (Chinese reproduces the Elvish only).",
+    "meaning_zh": "甘道夫试开都林之门的一句口令。译文未译出，只照录精灵语。",
+    "also_at": [],
+    "notes": "First of two opening spells tried in succession; the second is phrase-11.",
+    "audio": "phrase-10.mp3",
+    "duration_secs": 3.08,
+    "source": {
+      "chapter": 16,
+      "block": 111
+    }
+  },
+  {
+    "id": "phrase-11",
+    "chapter": 16,
+    "chapter_en": "A JOURNEY IN THE DARK",
+    "chapter_zh": "黑暗中的旅程",
+    "block": 112,
+    "language": "Sindarin",
+    "phrase": "Fennas nogothrim, lasto beth lammen!",
+    "meaning_en": "A spell Gandalf tries on the Doors of Durin, 'in a commanding voice'. Not translated in the text (Chinese reproduces the Elvish only).",
+    "meaning_zh": "甘道夫试开都林之门的另一句口令。译文未译出，只照录精灵语。",
+    "also_at": [],
+    "notes": "Immediately follows phrase-10; the doors do not stir.",
+    "audio": "phrase-11.mp3",
+    "duration_secs": 3.12,
+    "source": {
+      "chapter": 16,
+      "block": 112
+    }
+  },
+  {
+    "id": "phrase-12",
+    "chapter": 16,
+    "chapter_en": "A JOURNEY IN THE DARK",
+    "chapter_zh": "黑暗中的旅程",
+    "block": 123,
+    "language": "Sindarin",
+    "phrase": "Mellon!",
+    "meaning_en": "Friend! The password that opens the Doors of Durin. The inscription on the doors reads: 'Speak, friend, and enter.' (ch16 idx96)",
+    "meaning_zh": "朋友！打开都林之门的口令。门上铭文写道：“请说，朋友，然后进入。”（第16章块96）",
+    "also_at": [],
+    "notes": "The opening word is 'friend' by the book's own inscription translation.",
+    "audio": "phrase-12.mp3",
+    "duration_secs": 0.92,
+    "source": {
+      "chapter": 16,
+      "block": 123
+    }
+  },
+  {
+    "id": "phrase-13",
+    "chapter": 18,
+    "chapter_en": "LOTHLÓRIEN",
+    "chapter_zh": "洛丝罗瑞恩",
+    "block": 165,
+    "language": "Quenya",
+    "phrase": "Arwen vanimelda, namárië!",
+    "meaning_en": "Not translated in the text (Chinese reproduces the Elvish only). Context: Aragorn, remembering Arwen on Cerin Amroth, speaks a farewell in the Elvish tongue. Namárië is rendered 'Farewell!' in the translation of Galadriel's lament (ch20 idx91).",
+    "meaning_zh": "译文未译出（中文只照录精灵语）。上下文：阿拉贡在凯林阿姆洛斯追忆阿尔玟时用精灵语说的告别。namárië 在第20章告别歌的译文中对应“再见了！”（Farewell!）。",
+    "also_at": [
+      "namárië recurs in ch20 idx89, idx90"
+    ],
+    "notes": "First occurrence of namárië in the book. EPUB prints it lowercase ('namárië').",
+    "audio": "phrase-13.mp3",
+    "duration_secs": 2.88,
+    "source": {
+      "chapter": 18,
+      "block": 165
+    }
+  },
+  {
+    "id": "phrase-14",
+    "chapter": 20,
+    "chapter_en": "FAREWELL TO LÓRIEN",
+    "chapter_zh": "告别罗瑞恩",
+    "block": 84,
+    "language": "Quenya",
+    "phrase": "Ai! laurië lantar lassi súrinen,\nyéni únótimë ve rámar aldaron!",
+    "meaning_en": "Opening lines of Galadriel's farewell lament (Namárië). Frodo later renders the song into the Common Speech (ch20 idx91): 'Ah! like gold fall the leaves in the wind, long years numberless as the wings of trees!'",
+    "meaning_zh": "盖拉德丽尔告别歌（Namárië）开篇。弗罗多日后译出全歌（第20章块91）对应句：“啊，风中木叶纷落如金，岁月流逝，数不尽如林木羽叶！”",
+    "also_at": [],
+    "notes": "Verse 1 of the lament (blocks 84-90).",
+    "audio": "phrase-14.mp3",
+    "duration_secs": 6.52,
+    "source": {
+      "chapter": 20,
+      "block": 84
+    }
+  },
+  {
+    "id": "phrase-15",
+    "chapter": 20,
+    "chapter_en": "FAREWELL TO LÓRIEN",
+    "chapter_zh": "告别罗瑞恩",
+    "block": 85,
+    "language": "Quenya",
+    "phrase": "Yéni ve lintë yuldar avánier\nmi oromardi lisse-miruvóreva\nAndúnë pella, Vardo tellumar\nnu luini yassen tintilar i eleni\nómaryo airetári-lírinen.",
+    "meaning_en": "Second verse of Galadriel's lament. Frodo's later rendering (ch20 idx91) for this passage: 'The years have passed like swift draughts of the sweet mead in lofty halls beyond the West, beneath the blue vaults of Varda wherein the stars tremble in the song of her voice, holy and queenly.'",
+    "meaning_zh": "盖拉德丽尔告别歌第二节。弗罗多译文对应段：“岁月流逝，滔滔如彼岸大厅席上蜜酒流淌！瓦尔妲神圣庄严的歌声里，头顶深蓝天穹群星闪烁。”",
+    "also_at": [],
+    "notes": "Verse 2 of the lament.",
+    "audio": "phrase-15.mp3",
+    "duration_secs": 12.76,
+    "source": {
+      "chapter": 20,
+      "block": 85
+    }
+  },
+  {
+    "id": "phrase-16",
+    "chapter": 20,
+    "chapter_en": "FAREWELL TO LÓRIEN",
+    "chapter_zh": "告别罗瑞恩",
+    "block": 86,
+    "language": "Quenya",
+    "phrase": "Sí man i yulma nin enquantuva?",
+    "meaning_en": "A line of Galadriel's lament. Frodo's later rendering (ch20 idx91): 'Who now shall refill the cup for me?'",
+    "meaning_zh": "盖拉德丽尔告别歌中的一句。弗罗多译文对应句：“如今有谁来为我斟满酒杯？”",
+    "also_at": [],
+    "notes": "Single line between verses 2 and 3.",
+    "audio": "phrase-16.mp3",
+    "duration_secs": 3.04,
+    "source": {
+      "chapter": 20,
+      "block": 86
+    }
+  },
+  {
+    "id": "phrase-17",
+    "chapter": 20,
+    "chapter_en": "FAREWELL TO LÓRIEN",
+    "chapter_zh": "告别罗瑞恩",
+    "block": 87,
+    "language": "Quenya",
+    "phrase": "An sí Tintallë Varda Oiolossëo\nve fanyar máryat Elentári ortanë,\nar ilyë tier undulávë lumbulë;\nar sindanóriello caita mornië\ni falmalinnar imbë met, ar hísië\nuntúpa Calaciryo míri oialë.",
+    "meaning_en": "Third verse of Galadriel's lament. Frodo's later rendering (ch20 idx91) for this passage: 'For now the Kindler, Varda, the Queen of the Stars, from Mount Everwhite has uplifted her hands like clouds, and all paths are drowned deep in shadow; and out of a grey country darkness lies on the foaming waves between us, and mist covers the jewels of Calacirya for ever.'",
+    "meaning_zh": "盖拉德丽尔告别歌第三节。弗罗多译文对应段：“在永洁山巅上，点燃星辰的群星之后瓦尔妲，已高举双手，摒挡如云遮，每一条归途，深掩在雾影中。分隔两岸的灰海上，黑暗笼罩了白浪，迷雾遮断了卡拉奇尔雅隘口的光亮。”",
+    "also_at": [],
+    "notes": "Verse 3 of the lament.",
+    "audio": "phrase-17.mp3",
+    "duration_secs": 16.52,
+    "source": {
+      "chapter": 20,
+      "block": 87
+    }
+  },
+  {
+    "id": "phrase-18",
+    "chapter": 20,
+    "chapter_en": "FAREWELL TO LÓRIEN",
+    "chapter_zh": "告别罗瑞恩",
+    "block": 88,
+    "language": "Quenya",
+    "phrase": "Sí vanwa ná, Rómello vanwa, Valimar!",
+    "meaning_en": "A line of Galadriel's lament. Frodo's later rendering (ch20 idx91): 'Now lost, lost to those from the East is Valimar!'",
+    "meaning_zh": "盖拉德丽尔告别歌中的一句。弗罗多译文对应句：“如今何处追寻，此岸我等何处追寻主神之城维利玛？”（英译：Now lost, lost to those from the East is Valimar!）",
+    "also_at": [],
+    "notes": "Penultimate line of the lament.",
+    "audio": "phrase-18.mp3",
+    "duration_secs": 3.4,
+    "source": {
+      "chapter": 20,
+      "block": 88
+    }
+  },
+  {
+    "id": "phrase-19",
+    "chapter": 20,
+    "chapter_en": "FAREWELL TO LÓRIEN",
+    "chapter_zh": "告别罗瑞恩",
+    "block": 89,
+    "language": "Quenya",
+    "phrase": "Namárië! Nai hiruvalyë Valimar.",
+    "meaning_en": "Closing lines of Galadriel's lament. Frodo's later rendering (ch20 idx91): 'Farewell! Maybe thou shalt find Valimar.'",
+    "meaning_zh": "盖拉德丽尔告别歌尾句。弗罗多译文对应句：“再见了！愿汝得见维利玛，一路平安！”",
+    "also_at": [],
+    "notes": "Namárië = farewell; first occurrence of the word is phrase-13 (ch18).",
+    "audio": "phrase-19.mp3",
+    "duration_secs": 3.32,
+    "source": {
+      "chapter": 20,
+      "block": 89
+    }
+  },
+  {
+    "id": "phrase-20",
+    "chapter": 20,
+    "chapter_en": "FAREWELL TO LÓRIEN",
+    "chapter_zh": "告别罗瑞恩",
+    "block": 90,
+    "language": "Quenya",
+    "phrase": "Nai elyë hiruva. Namárië!",
+    "meaning_en": "Final line of Galadriel's lament. Frodo's later rendering (ch20 idx91): 'Maybe even thou shalt find it. Farewell!'",
+    "meaning_zh": "盖拉德丽尔告别歌末句。弗罗多译文对应句：“愿汝终将得见维利玛。再见了！”",
+    "also_at": [],
+    "notes": "Last line of the lament.",
+    "audio": "phrase-20.mp3",
+    "duration_secs": 3.28,
+    "source": {
+      "chapter": 20,
+      "block": 90
+    }
+  }
+]
