@@ -1,0 +1,26 @@
+{
+  "task_id": "HP-B1-TRANSITION-C11-20261209",
+  "delivered_at": "2026-12-09T17:37:53+08:00",
+  "delivered_by": "other-ai",
+  "files": [
+    {
+      "path": "live: hp-gryffindor-reading/app-root/chapter-11.html",
+      "note": "主站交付物在 workbuddy host，不在 muse-audiobooks 仓；本地源 /Volumes/Mac 2T/workbuddy/2026-12-04-21-39-41/hp-gryffindor/chapter-11.html",
+      "size_bytes": 55298,
+      "md5": "580b44171126445aec16b70dd9d2fb27",
+      "raw_url": "https://hp-gryffindor-reading.app.workbuddy.host/chapter-11.html?v=6252f943",
+      "access_url": "https://hp-gryffindor-reading.app.workbuddy.host/?sharecode=OXSPFZN3DD",
+      "http_status": 200,
+      "http_check": "sharecode 深链经真浏览器带会话 200（curl 无会话 403 为已知 sharecode 网关行为，非故障）；线上真浏览器点目录→第11章首播过场+正文100块已验"
+    }
+  ],
+  "counts": {
+    "chapters": 1,
+    "blocks_ch11": 100,
+    "images_reused": 1,
+    "images_new": 0,
+    "video_files": 0,
+    "audio_new": 0
+  },
+  "notes": "只改第11章过场入口：内联 2.3s 雾效（CSS transform/opacity + Canvas≤50粒子/DPR≤2，无视频）。主图复用已上线 illu/chapter-11/3.png（同章首图，object-position 50% 28%）；悬念句用无剧透句“这个星期六…格兰芬多对斯莱特林”；正文 HP_DATA 100 块逐字零改动（md5 守恒 938db84e…）。首次才播（localStorage hp_ch11_cine_seen）、点任意处/跳过即进、减弱动效只留0.3s淡入淡出、默认无声、雾正文前散尽不盖字。ch10/ch12 未动。与验收清单逐项对照，无未说明的替代。"
+}
