@@ -16,17 +16,18 @@
       "owner": "other-ai",
       "status": "verifying",
       "title": "密室 Ch3–Ch4 插图按肖像包重画（12 张）"
-    },
-    {
-      "due": "2026-12-09 立即",
-      "id": "HP-B2-INTEGRATE-C03C04-20261209",
-      "owner": "other-ai",
-      "status": "open",
-      "title": "密室 Ch3–Ch4 接入主站阅读器并重新部署"
     }
   ],
   "protocol_version": "1.0",
-  "updated_at": "2026-12-09T08:43:14+08:00",
-  "updated_by": "muse",
-  "delivered": []
+  "updated_at": "2026-12-09T09:09:30+08:00",
+  "updated_by": "other-ai",
+  "delivered": [
+    {
+      "id": "HP-B2-INTEGRATE-C03C04-20261209",
+      "owner": "other-ai",
+      "status": "delivered",
+      "due": "2026-12-09 立即",
+      "title": "密室 Ch3–Ch4 接入主站阅读器并重新部署"
+    }
+  ]
 }

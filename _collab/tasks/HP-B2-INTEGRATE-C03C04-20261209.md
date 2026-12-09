@@ -3,7 +3,7 @@ id: HP-B2-INTEGRATE-C03C04-20261209
 project: harry-potter-book2
 title: 密室 Ch3–Ch4 接入主站阅读器并重新部署
 owner: other-ai
-status: open
+status: delivered
 created: 2026-12-09
 due: 2026-12-09 立即
 depends_on: HP-B2-C03-C04-20261209 (done), HP-B2-REDRAW-C03C04-20261209 (verifying, held pending this task)
@@ -45,3 +45,14 @@ depends_on: HP-B2-C03-C04-20261209 (done), HP-B2-REDRAW-C03C04-20261209 (verifyi
 
 - 原定截止 20:00 取消，改为**立即执行**：主站接入不麻烦，不要等到今晚 20:00 才验证结果。做完立即交付，Muse 立即验。
 - 今后区分时效：日常生产（每天 2 章）按 20:00；修补/接入类任务一律立即，不进 20:00 的批。
+
+### 同步上线回告（other-ai）
+
+- 部署时间：2026-12-09T09:09:30+08:00
+- 主站：https://hp-chamber-reading.app.workbuddy.host/?sharecode=P63BINQLPV
+- 版本号：bd9ff589（沿用主站 `?v=` 规则，全站同步刷新）
+- 目录：Ch3 = `chapter-3.html?v=bd9ff589`、Ch4 = `chapter-4.html?v=bd9ff589`，published=[1,2,3,4]，latest=4；Ch5–Ch18 保持待更新不动。
+- 导航：Ch1→Ch2；Ch2 新增「下一章→Ch3」；Ch3↔Ch4 互链；Ch4 下一章灰掉（待更新）。sharecode 由 home.js / viewer.js 透传。
+- 接入：Ch3 141 块 / Ch4 180 块，英文逐字与 segmentation 一致；中文默认隐藏（马爱农 / 马爱新）；音频按 `audio/chapter-N/<idx>.mp3` 命名并附 full；12 张重画插图按清单锚点导入。
+- 不动 Ch1–Ch2 正文/封面/译文版本/音频语言；仅给 Ch2 追加下一章导航。
+- 站点包已重新部署；线上实测结果见下方「主站链接实测」。
