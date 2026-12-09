@@ -74,8 +74,10 @@
       "title": "密室 Ch17–Ch18 章节页 + 音频 + 插图（主站上线，全书收尾）"
     }
   ],
-  "protocol_version": "1.0",
-  "updated_at": "2026-12-09T12:46:16+08:00",
+  "protocol_version": "1.1",
+  "updated_at": "2026-12-09T12:50:36+08:00",
   "updated_by": "muse",
-  "delivered": []
+  "delivered": [],
+  "illustration_owner": "muse",
+  "notes": "协议 v1.1（2026-12-09）：插图与美学归 Muse，经黑板按章交图包；对方 AI 只按锚点导入、不重画，只做拼装、音频、格式、发布主站。"
 }
