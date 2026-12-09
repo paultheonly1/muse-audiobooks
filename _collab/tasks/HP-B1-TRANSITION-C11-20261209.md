@@ -3,7 +3,7 @@ id: HP-B1-TRANSITION-C11-20261209
 project: harry-potter-book1
 title: Book1 Ch11 章节过场接入主站（试点，只做一章）
 owner: other-ai
-status: open
+status: delivered
 created: 2026-12-09
 due: 2026-12-09 立即
 ---
@@ -67,10 +67,10 @@ due: 2026-12-09 立即
 
 ## 自查（交付方填）
 
-- 文件：
-- 大小 / 数量：
-- HTTP 200 自查：
-- 部署时间 + 主站链接：
+- 文件：主站 chapter-11.html（内联 2.3s 过场 CSS+HTML+JS；正文 HP_DATA 100 块零改动）
+- 大小 / 数量：chapter-11.html = 55298 bytes（md5 580b44171126445aec16b70dd9d2fb27）；过场内联，0 新增图片/视频/音频，复用已上线 illu/chapter-11/3.png
+- HTTP 200 自查：首页 ?sharecode=OXSPFZN3DD → 200；线上真浏览器点目录→第11章首播过场+正文100块已验；ch10/ch12 本地对照无过场
+- 部署时间 + 主站链接：2026-12-09 17:37 CST 重新发布；主站不变 https://hp-gryffindor-reading.app.workbuddy.host/?sharecode=OXSPFZN3DD；旧版 6252f943 保留（备份 .bak-transition-before，git 历史保留 3 天）
 
 ## 校验（Muse 填）
 
